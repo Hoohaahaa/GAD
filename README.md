@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src="assets/story/gad-signal.svg" alt="GAD — from product intent to industrial reality" width="100%" /></p>
+
 ---
 
 ## 00 / SIGNAL
