@@ -1,69 +1,84 @@
-# GAD visual identity and repository storytelling
+# Repository presentation and visual system
 
-## Experience objective
+## Purpose
 
-The repository should feel like the entrance to a serious, ambitious industrial intelligence company — not a generic AI startup template and not a developer-only code project. It should communicate scale, precision, systems thinking and a sense of motion.
+This document defines how the **GitHub repository itself** should communicate GAD. It is not a specification for the visual design of the GAD product interface.
+
+The repository is a practical product and investment-preparation workspace. Its job is to make the concept understandable quickly, then let a reader drill down into evidence, workflows, architecture and business logic.
+
+## Communication priorities
+
+A reader should be able to answer these questions in order:
+
+1. What is GAD?
+2. What industrial problem or coordination gap does it address?
+3. Where does it sit relative to existing software and organisations?
+4. What is the first narrow commercial use case?
+5. How does the proposed system work?
+6. What is feasible now, what needs validation, and what is long-term vision?
+7. Why could this become a viable business?
+
+Do not make atmosphere or visual novelty compete with these answers.
 
 ## Visual direction
 
-**Swiss editorial structure × industrial instrumentation × computational futurism × manga-like narrative pacing.**
+**Swiss editorial information design × industrial technical documentation.**
 
-### Core visual language
-- full-width compositions and generous horizontal space;
-- strong typographic hierarchy and restrained editorial grids;
-- high-contrast dark surfaces with warm off-white documentation surfaces;
-- one sharp signal accent (acid yellow-green or electric chartreuse) used sparingly;
-- thin technical lines, coordinates, nodes, graph edges and measured annotations;
-- abstract particle fields and gravitational / orbital metaphors;
-- real industrial geometry, tooling details and factory photography where relevant;
-- Persian and English typography treated as first-class elements.
+- Clear hierarchy and concise section titles.
+- Calm off-white and charcoal surfaces, with one restrained signal accent.
+- Strong grid, consistent spacing and readable line lengths.
+- Diagrams that explain relationships, boundaries and workflows.
+- Real industrial references when they add evidence or context.
+- English and Persian typography treated as first-class elements.
+- Consistent labels for status: confirmed, hypothesis, evidence required and future scope.
 
-Avoid generic purple AI gradients, random neon decoration, emoji-heavy developer aesthetics, stock images of humanoid robots, meaningless dashboards, invented metrics and visual effects that make technical information harder to read.
+Avoid decorative futurism, random neon effects, meaningless data visualisations, generic AI imagery, emoji-heavy developer styling and oversized visual elements that delay comprehension.
 
-## Bilingual identity
+## How to use visual sequences
 
-The repository's top-level identity should show both **GAD** and **سامانه هوشمندی و هماهنگی میان طراحی محصول و تولید صنعتی**. Persian should not be hidden in a footer. It should be visible in the opening composition and used for selected narrative annotations.
+A sequence of panels may be used only when it makes a process easier to understand — for example, showing how one engineering change affects tooling, drawings and supplier handoffs.
 
-## Storytelling structure
+This is not a manga, comic-book or cinematic-scroll direction. Do not add panels, dramatic reveals or story effects as decoration. Prefer a single clear diagram when it communicates the same information faster.
 
-The README should read as a visual sequence, with each chapter advancing the argument.
+## GitHub README constraints
 
-### Chapter 00 — Signal
-A physical product begins as intent. Show the GAD mark, bilingual descriptor and a short thesis.
+GitHub README is a document, not a custom web application. Use native Markdown, tables, concise diagrams, and static SVG/PNG assets. Do not depend on custom JavaScript, arbitrary CSS, WebGL or scroll-triggered animation.
 
-### Chapter 01 — Fragmentation
-A product's lifecycle is distributed across disconnected people, files, systems and organisations. Show fragments that do not yet connect.
+Prioritise:
+- mobile readability;
+- fast scanning;
+- accessible contrast;
+- descriptive links;
+- diagrams that remain legible at repository width;
+- a short top-level explanation before deep documentation.
 
-### Chapter 02 — The missing layer
-Show GAD as the coordination and intelligence layer connecting these fragments — not replacing specialist tools.
+If a concept requires richer interaction, provide a separate diagram or a clearly labelled design artifact rather than implying the README itself is interactive.
 
-### Chapter 03 — The product graph
-Reveal the product as a living graph of requirements, parts, revisions, materials, tooling, suppliers, machines, cost and quality.
+## Diagram standards
 
-### Chapter 04 — One change, many consequences
-A single design revision propagates through engineering, tooling, procurement, cost and production. This is a powerful visual explanation of the platform's value.
+Every diagram should:
+- have one clear question it answers;
+- show direction of flow where relevant;
+- distinguish systems, people, data and decisions;
+- label the first-release scope separately from future scope;
+- avoid implying integrations or capabilities that have not been validated;
+- include a short plain-language explanation immediately nearby.
 
-### Chapter 05 — The industrial network
-Show multiple organisations collaborating through controlled information boundaries.
+## Repository information architecture
 
-### Chapter 06 — The first wedge
-Make the initial injection-moulding workflow tangible and specific. Explain why this is the starting point, not the final boundary.
+The README is the executive overview. The Start Here page is the reading guide. Deeper documents should each own one subject and link to related documents rather than repeating the entire thesis.
 
-### Chapter 07 — The horizon
-Show the wider platform connecting product creation to industrial operations and feedback.
+Recommended reading paths:
+- **Investor:** README → platform thesis → first wedge → market evidence → business model → capital plan → roadmap.
+- **Technical reviewer:** README → product definition → system architecture → engineering graph → feasibility and scope.
+- **Industrial expert:** README → first wedge → customer discovery → product operating model → risks and open questions.
 
-## Manga / cinematic scroll treatment
+## Acceptance criteria
 
-The visual narrative can borrow pacing from manga without becoming comic-book decoration: large establishing frames for the industrial world; narrow panels for fragmented workflow details; strong gutters and deliberate pauses; occasional full-bleed diagrams; sequential reveal of a dependency graph; and a recurring visual motif of one signal line connecting isolated nodes. The reader should feel that each scroll reveals a new layer of the system.
-
-## GitHub constraints
-
-GitHub README rendering is not a full web canvas. It does not reliably support custom JavaScript, scroll-triggered animation, arbitrary CSS or WebGL. Therefore README should use static SVG/PNG assets, tables, Mermaid where useful, and native Markdown. Motion can be represented through sequential frames or optimised GIF/video assets where useful. A future presentation microsite can provide full-screen WebGL, scroll choreography and richer interaction. README must remain readable on mobile and with reduced-motion preferences.
-
-## Asset system
-
-Suggested asset directory: assets/brand for wordmark, symbol, palette and typography notes; assets/story for chapter frames and visual sequences; assets/diagrams for system maps and lifecycle diagrams; assets/interface for conceptual interface stills; assets/texture for restrained technical textures and backgrounds.
-
-## Design acceptance criteria
-
-A visual is successful only if it clarifies a product concept, relationship, workflow or strategic distinction. Atmosphere is welcome; decoration without meaning is not.
+The repository is ready to share when:
+- GAD can be explained in one sentence and one diagram;
+- the first customer and first workflow are explicit;
+- product vision and first-release scope are not confused;
+- system boundaries and integration assumptions are understandable;
+- all market and technical claims are sourced or labelled as hypotheses;
+- a reader can find the detailed answer to each major question without searching through unrelated files.
