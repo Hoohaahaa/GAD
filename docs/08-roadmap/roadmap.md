@@ -1,48 +1,60 @@
-# Roadmap and validation gates
+# نقشه راه ۱۲ هفته‌ای و دروازه‌های تصمیم
 
-## Phase 0 — discovery and scope lock (weeks 1–3)
-- Interview workshops and manufacturers.
-- Select one bounded injection-mould part family.
-- Secure sample files and data permissions.
-- Baseline a repeated workflow.
-- Select CAD kernel/toolchain after licensing and automation review.
-**Gate:** at least two credible design partners and one workflow with measurable cost/time.
+## هدف دوره
+در ۱۲ هفته، امکان‌پذیری و ارزش یک گردش‌کار محدود غربالگری DFM فایل STEP برای قطعه تزریق پلاستیک بررسی شود. هدف ساخت پلتفرم کامل، CAD پارامتریک یا طراحی خودکار قالب نیست.
 
-## Phase 1 — technical proof (weeks 4–8)
-- STEP import and geometry inspection.
-- Structured requirement/project model.
-- Parametric feature generation for the chosen part family.
-- First conversational edits mapped to deterministic operations.
-- Explainable DFM checks.
-**Gate:** repeatable results on a small, permissioned benchmark set, reviewed by an experienced engineer.
+## مبنای تقویمی
+برنامه نمونه بر اساس شروع دوره در **۱ بهمن ۱۴۰۵ (۲۱ ژانویه ۲۰۲۷)** تنظیم شده است. اگر تاریخ رسمی شروع متفاوت باشد، بازه‌ها باید به همان نسبت جابه‌جا شوند.
 
-## Phase 2 — pilot MVP (weeks 9–16)
-- 3D viewport and parameter/feature editing.
-- Revision history and comparison.
-- Engineering drawing/report output.
-- Workshop-specific DFM configuration.
-- One selected mould-assistance workflow.
-**Gate:** a workshop can complete a real task with lower measured effort or faster turnaround, without unacceptable engineering risk.
+## برنامه اجرایی
 
-## Phase 3 — commercial validation (weeks 17–24)
-- Run 2–3 pilots where available.
-- Measure baseline vs GAD-assisted workflow.
-- Document accepted/rejected suggestions and failure modes.
-- Test willingness to pay and recurring usage.
-- Prepare next funding plan based on evidence.
-**Gate:** repeat use, paid-pilot conversion or a clear evidence-backed reason to pivot.
+| بازه | تمرکز | خروجی قابل بررسی |
+|---|---|---|
+| هفته ۱–۲ | کشف مشتری و مسئله | مصاحبه‌های ثبت‌شده، نقشه گردش‌کار فعلی، فهرست موانع داده و خرید |
+| هفته ۳–۴ | قفل دامنه و امکان‌سنجی | انتخاب یک خانواده قطعه، فایل‌های مجاز، ابزار منتخب، تعریف معیارهای آزمون |
+| هفته ۵–۶ | اثبات فنی | STEP intake، کنترل واحد/هندسه و حداقل دو بررسی هندسی نامزد با نتایج آزمون |
+| هفته ۷–۸ | گزارش و بازبینی | گزارش شواهددار، نمایش یافته‌ها، ثبت محدودیت و بازبینی متخصص |
+| هفته ۹–۱۰ | پایلوت محدود | آزمون روی فایل‌های واقعی مجاز در یک کارگاه یا با شریک صنعتی |
+| هفته ۱۱–۱۲ | ارزیابی و تصمیم | مقایسه با روش فعلی، خطاها، زمان بازبینی، استفاده مجدد و تصمیم مسیر بعد |
 
-## Beyond six months
-- More injection-mould part families.
-- Deeper mould design and component automation.
-- Die-casting module after process research and partner access.
-- Enterprise APIs and integrations.
-- Ceramics/porcelain exploration only as a separate process module with its own expert partner and validation.
-- Broader product-to-production platform.
+## گانت
 
-## Non-goals during the first six months
-- Train a foundation model.
-- Build a new CAD kernel.
-- Support every manufacturing process.
-- Automate all mould types end-to-end.
-- Claim production release without customer engineering approval.
+```mermaid
+gantt
+    title GAD — برنامه ۱۲ هفته‌ای
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d %b
+    section کشف و دامنه
+    مصاحبه و نقشه گردش‌کار       :a1, 2027-01-21, 14d
+    انتخاب خانواده و داده مجاز    :a2, 2027-02-04, 14d
+    section اثبات فنی
+    STEP intake و هندسه           :b1, 2027-02-18, 14d
+    بررسی‌های DFM محدود           :b2, 2027-03-04, 14d
+    section گزارش و پایلوت
+    گزارش و بازبینی متخصص         :c1, 2027-03-18, 14d
+    پایلوت و مقایسه                :c2, 2027-04-01, 14d
+```
+
+## دروازه‌های تصمیم
+
+### Gate 1 — پایان هفته ۴
+ادامه فقط در صورت دسترسی به مسئله تکرارشونده و نقش خریدار/کاربر، فایل‌های مجاز یا مسیر روشن اخذ آن‌ها، انتخاب خانواده قطعه محدود و تأیید امکان‌پذیری اولیه ابزار و مجوزها. در غیر این صورت، مسئله یا مشتری تغییر می‌کند؛ توسعه دامنه وسیع‌تر نمی‌شود.
+
+### Gate 2 — پایان هفته ۶
+حداقل دو بررسی هندسی باید روی مجموعه مرجع محدود، تکرارپذیر و قابل مقایسه با نتیجه مرجع باشند. اگر نه، دامنه به گزارش نیمه‌دستی/کارشناس‌یار کاهش می‌یابد یا پروژه متوقف/بازتعریف می‌شود.
+
+### Gate 3 — پایان هفته ۸
+متخصص باید بتواند یافته‌ها، فرضیات و محدودیت‌ها را بازبینی کند. یافته بدون شواهد یا با قطعیت ناموجه وارد گزارش نهایی نمی‌شود.
+
+### Gate 4 — پایان هفته ۱۲
+ادامه مسیر نیازمند یکی از این سیگنال‌هاست: استفاده مجدد در گردش‌کار واقعی؛ تمایل مکتوب به پایلوت پولی/قرارداد؛ یا شواهد قوی از مسئله و اصلاح مشخص مدل محصول. نبود این شواهد به معنی توقف، تغییر مشتری یا تغییر مسئله است؛ نه افزودن قابلیت بیشتر.
+
+## وابستگی‌های حیاتی
+- جذب/همکاری تخصص فنی و مهندسی قالب؛
+- فایل‌های واقعی با مجوز؛
+- ابزار هندسی با مجوز و امکان استفاده؛
+- متخصص بازبین؛
+- همکاری کارگاه و دسترسی به روش فعلی.
+
+## خارج از دوره
+CAD پارامتریک، تولید نقشه، طراحی کامل قالب، شبیه‌سازی تزریق، اتصال ERP/MES/PLM و بازارگاه تأمین‌کنندگان، مراحل بعدی‌اند.

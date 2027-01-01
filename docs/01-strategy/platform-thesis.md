@@ -1,58 +1,56 @@
-# GAD — Platform thesis
+# GAD — تز پلتفرم
 
-## The category we are defining
+## جایگاه
 
-**GAD is the intelligence and coordination layer between product creation and industrial production.**
+**GAD لایه هوشمندی میان خلق محصول و تولید صنعتی است.**
 
-GAD is not positioned as another CAD authoring tool, a replacement for established engineering systems, or a generic AI copilot. It is a product-to-production platform that connects the people, software, industrial knowledge, decisions, assets and operational systems involved in bringing a physical product into the world.
+GAD نه یک نرم‌افزار CAD دیگر است، نه جایگزین Autodesk یا Siemens، و نه یک چت‌بات عمومی برای فایل‌های کارخانه. نقش موردنظر آن اتصال زمینه، تصمیم‌ها و گردش‌کارهایی است که میان ابزارهای تخصصی، مهندسان، کارگاه‌ها و تولیدکنندگان پراکنده‌اند.
 
-> Autodesk helps create the design. GAD helps coordinate the life of the product.
+## شکاف مسئله
 
-This is a strategic positioning statement, not a claim that GAD already performs every capability described here.
+یک قطعه صنعتی از تعریف نیاز تا طراحی، مهندسی، انتخاب ماده و فرایند، قالب‌سازی، تأمین، تولید و کنترل کیفیت عبور می‌کند. در هر مرحله، بخشی از اطلاعات در فایل CAD، نقشه، ایمیل، پیام، spreadsheet، نرم‌افزارهای سازمانی یا دانش افراد قرار دارد.
 
-## The gap
+مسئله‌ای که GAD دنبال می‌کند صرفاً نبود یک داشبورد یکپارچه نیست؛ مسئله از دست رفتن ارتباط میان اطلاعات است:
+- این قطعه برای چه نیازی طراحی شده؟
+- کدام فرض ماده یا فرایند مبنای تصمیم بوده؟
+- چه چیزی در نسخه جدید تغییر کرده؟
+- کدام بررسی یا سند باید دوباره بازبینی شود؟
+- چه فرد یا سازمانی مسئول اقدام بعدی است؟
+- کدام نتیجه اندازه‌گیری شده و کدام صرفاً پیشنهاد است؟
 
-A physical product passes through multiple domains: product intent and requirements; industrial design and engineering; CAD, simulation and documentation; materials and process selection; tooling and mould engineering; suppliers and procurement; production planning and factory operations; quality and corrective action; logistics, cost and commercial performance.
+وجود و شدت این شکاف در بخش هدف بازار ایران باید با مصاحبه و داده واقعی تأیید شود.
 
-These domains use different tools, teams, files, vocabularies and sources of truth. Important decisions are distributed across CAD files, spreadsheets, email, messaging, ERP/PLM systems, workshop expertise and human memory.
+## نقطه ورود و فرضیه ارزش
 
-The opportunity is not simply to put all these screens in one dashboard. It is to connect their underlying context: what a product is, why a decision was made, what changed, who is affected, what it costs, what must happen next and whether the result is ready to move downstream.
+در ۱۲ هفته نخست، GAD یک مسئله محدود را بررسی می‌کند: غربالگری DFM فایل STEP برای قطعه تزریق پلاستیک و ارائه گزارش قابل بازبینی.
 
-## The product promise
+ارزش احتمالی برای کارگاه عبارت است از ساختارمندکردن بررسی اولیه، آشکارکردن بعضی ریسک‌ها پیش از ورود به طراحی قالب، ثبت فرضیات و کاهش رفت‌وبرگشت اطلاعات. هیچ‌یک از این صرفه‌جویی‌ها یا نتایج هنوز اندازه‌گیری و اثبات نشده‌اند.
 
-GAD aims to provide a persistent, traceable context for the industrial life of a product. It should help organisations understand product intent and constraints; coordinate engineering work across disciplines and organisations; connect design artefacts to materials, processes, tooling and production capabilities; understand the cost, schedule and impact of decisions; preserve provenance, approvals and revision history; identify downstream consequences when something changes; connect existing specialist tools; and learn from production and quality feedback.
+## نقش مکمل در اکوسیستم
 
-## The platform model
+| سیستم/بازیگر | نقش معمول | نقش مکمل موردنظر GAD |
+|---|---|---|
+| CAD/CAE | ساخت و تحلیل مدل | پیوند فایل و نتایج به نیازمندی، تصمیم و گردش‌کار |
+| PLM/PDM | مدیریت داده و نسخه محصول | گسترش زمینه تصمیم و هماهنگی بین سازمان‌ها |
+| ERP/MES | منابع، سفارش و اجرای تولید | اتصال تغییر مهندسی به اطلاعات عملیاتی |
+| کارگاه و تأمین‌کننده | تخصص و اجرای واقعی | ثبت قابلیت، مسئولیت، بازخورد و تحویل کار |
 
-- **Context layer:** product identity, requirements, decisions, evidence and revisions.
-- **Engineering intelligence:** reasoning over geometry, constraints, process knowledge and change impact.
-- **Coordination layer:** tasks, handoffs, approvals, responsibilities and dependencies.
-- **Industrial operations context:** suppliers, machines, capacity, materials, cost, quality and production status.
-- **Integration layer:** CAD, CAE, PLM, ERP, MES, QMS, procurement and supplier systems.
-- **Experience layer:** role-aware workspaces and visual representations of the product lifecycle.
+## مدل پلتفرم در آینده
 
-## What GAD is not
+- زمینه محصول: نیازمندی‌ها، نسخه‌ها، تصمیم‌ها و شواهد؛
+- هوشمندی مهندسی: هندسه، ماده، فرایند و بررسی‌های DFM؛
+- هماهنگی: وظایف، تأییدها، تحویل‌ها و اثر تغییر؛
+- زمینه عملیات: تأمین‌کننده، ظرفیت، هزینه، کیفیت و تولید؛
+- یکپارچه‌سازی: اتصال به ابزارهای تخصصی و سازمانی؛
+- تجربه کاربری: فضای کاری متناسب با نقش‌های مختلف.
 
-- Not a replacement for every CAD, CAE, PLM, ERP or MES system.
-- Not a generic chatbot placed on top of manufacturing data.
-- Not a marketplace as its initial product.
-- Not an autonomous authority for safety-critical engineering decisions.
-- Not a promise to automate every manufacturing process at launch.
+## فرضیه‌های مزیت رقابتی
 
-## Initial entry point
+ممکن است مزیت بلندمدت از زمینه محصول ساختارمند، گردش‌کارهای اعتبارسنجی‌شده، سابقه تصمیم و تغییر، اتصال به فرایندهای کارگاه و داده بازخورد تولید ایجاد شود. این دارایی‌ها هنوز وجود ندارند و صرفاً با ساخت نرم‌افزار یا نوشتن prompt ایجاد نمی‌شوند؛ به استفاده واقعی، مجوز داده، اعتبارسنجی و اعتماد مشتری نیاز دارند.
 
-The initial commercial wedge remains injection-moulded products and the workflows around mould-making workshops. This is a focused environment in which GAD can learn the real relationships between part design, tooling, supplier capability, cost, revisions and production outcomes. The wedge is a way into the platform, not the limit of the long-term vision.
+## مرزهای غیرقابل مذاکره
 
-## Strategic moat hypotheses
-
-Potential defensibility may emerge from a structured, permissioned product-to-production context graph; accumulated process and supplier capability data; traceable decision and change histories; embedded cross-company workflows; integrations into existing engineering and operational systems; and feedback connecting design intent to real production outcomes. These are hypotheses to validate through customer discovery and deployment, not existing assets or guaranteed advantages.
-
-## Architecture principle
-
-GAD should be designed as a platform of connected domains, not a monolith of unrelated features. A common identity, semantic model, permission system, event history and evidence model should connect specialised modules.
-
-The architecture must distinguish system of record from derived interpretation; deterministic engineering result from AI-generated hypothesis; verified fact from estimate; recommendation from approved decision; and internal data from shared supplier/customer data.
-
-## Positioning in one sentence
-
-GAD connects the intelligence, decisions and operational systems behind a physical product — from its original intent to its industrial life.
+- نتیجه AI به‌تنهایی مجوز مهندسی یا تولید نیست.
+- گزارش غربالگری معادل شبیه‌سازی کامل یا تأیید تولیدپذیری نیست.
+- داده مشتری بدون مجوز کتبی برای آموزش استفاده نمی‌شود.
+- تصمیم مهندسی مهم باید قابل ردیابی و تأیید انسانی باشد.

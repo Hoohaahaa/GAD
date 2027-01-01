@@ -1,29 +1,37 @@
-# Business model and go-to-market
+# مدل کسب‌وکار و ورود به بازار
 
 ## Beachhead
-Sell first to mould-making workshops, not to “all manufacturers”. The workshop is close to the tooling workflow, understands the cost of engineering time and can assess whether output is useful.
 
-## Initial commercial offer hypotheses
-1. **Paid engineering pilot:** a bounded project on a real part, with agreed baseline and acceptance criteria.
-2. **Workshop subscription:** seats/projects/usage for CAD assistance, DFM and documentation.
-3. **Enterprise deployment:** private environment, access controls and integration for larger manufacturers.
-4. **API usage:** later, once service reliability and repeatability are proven.
+کارگاه‌های قالب‌سازی تزریق پلاستیک، نه «همه تولیدکنندگان». این مجموعه‌ها به فایل قطعه و تصمیم‌های مهندسی نزدیک‌اند و می‌توانند کیفیت گزارش غربالگری را ارزیابی کنند.
 
-Do not set public pricing until interviews establish willingness to pay and delivery cost. Test value-based pricing against engineer-hours saved, faster quote turnaround and avoided rework.
+## پیشنهاد اولیه قابل آزمون
 
-## Sales motion
-- Founder-led discovery and technical demos.
-- Start from one real customer part, not a generic demo object.
-- Sign data-use and confidentiality terms before file transfer.
-- Deliver a measurable pilot.
-- Convert successful pilot into a recurring workflow.
-- Build references and partner channels through tooling suppliers, CAD resellers and industrial associations.
+1. **پایلوت مهندسی پولی:** بررسی تعداد محدودی فایل و گردش‌کار با معیار پذیرش توافق‌شده.
+2. **اشتراک کارگاهی:** فقط پس از اثبات استفاده تکرارشونده و هزینه ارائه قابل پیش‌بینی.
+3. **استقرار سازمانی:** برای تولیدکنندگان بزرگ‌تر با نیازهای امنیتی و اتصال داخلی.
+4. **API:** مرحله بعد، پس از اثبات پایداری و تکرارپذیری سرویس.
 
-## What to sell first
-A focused “DFM + engineering handoff copilot” may be easier to sell than full autonomous mould generation. It can surface manufacturability risks, prepare structured reports and accelerate repeatable CAD/drawing tasks while the human engineer retains control.
+قیمت عمومی در این مرحله تعیین نمی‌شود. قیمت‌گذاری باید با هزینه فعلی کارگاه، زمان مهندس، هزینه بازکاری و ارزش واقعی گزارش مقایسه شود.
 
-## Defensibility
-Customer workflow integration, validated process rules, engineering evaluation data, trusted revision history and distribution relationships. A prompt interface alone is not defensible.
+## مسیر فروش
 
-## Expansion
-After repeatable injection-moulding usage: more part families, mould-design automation, die casting, enterprise integrations and API products. Expansion must follow evidence, not roadmap enthusiasm.
+- گفت‌وگوی بنیان‌گذار با مالک و کاربر؛
+- انتخاب یک فایل و مسئله واقعی؛
+- توافق محرمانگی و معیار پذیرش؛
+- اجرای پایلوت و ثبت مقایسه؛
+- تبدیل به استفاده تکرارشونده یا قرارداد پولی در صورت اثبات ارزش؛
+- توسعه کانال از طریق تأمین‌کنندگان قالب، فروشندگان CAD و انجمن‌های صنعتی.
+
+## فرضیه‌های ارزش
+
+- ساختارمند شدن بررسی اولیه؛
+- آشکار شدن بعضی ریسک‌ها زودتر؛
+- مستندسازی فرض‌ها و تصمیم‌ها؛
+- کاهش رفت‌وبرگشت اطلاعات میان مشتری و کارگاه.
+
+این موارد فعلاً فرضیه‌اند و نباید به‌عنوان صرفه‌جویی اثبات‌شده تبلیغ شوند.
+
+## دفاع‌پذیری احتمالی
+
+دانش فرایندی اعتبارسنجی‌شده، تاریخچه تصمیم و تغییر، اتصال به گردش‌کار واقعی، داده ارزیابی دارای مجوز و اعتماد متخصص می‌توانند در آینده مزیت ایجاد کنند. یک رابط prompt به‌تنهایی مزیت پایدار نیست.
+

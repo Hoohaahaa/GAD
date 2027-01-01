@@ -1,47 +1,38 @@
-# Opportunity frontier — overlooked high-value workflows
+# مرز فرصت‌ها — گردش‌کارهای ارزشمند برای بررسی
 
-This document identifies adjacent opportunities worth investigating. These are hypotheses, not commitments or validated market claims.
+این سند فرصت‌های مجاور را معرفی می‌کند. این موارد فرضیه‌اند، نه تعهد محصول یا ادعای بازار تأییدشده.
 
-## 1. Engineering change intelligence
-A customer asks for a small revision; the real cost is discovering every affected dimension, feature, mould component, drawing, BOM and process assumption. GAD could build a change-impact graph and produce a review package. This may be more defensible than raw geometry generation.
+## ۱. هوشمندی تغییرات مهندسی
+یک تغییر کوچک می‌تواند ابعاد، featureها، اجزای قالب، نقشه، BOM و فرض‌های فرایندی را تحت تأثیر قرار دهد. GAD می‌تواند وابستگی‌ها را شناسایی و بسته بازبینی ایجاد کند.
 
-## 2. Manufacturability and quote intelligence
-Workshops repeatedly estimate whether a part can be made, how complex the mould may be, what machine size/cavity count might be appropriate, and what drives cost or lead time. A quoting/feasibility assistant could be a valuable early paid workflow, provided estimates are clearly labelled and calibrated against workshop data.
+## ۲. هوشمندی تولیدپذیری و برآورد
+کارگاه‌ها امکان‌پذیری قطعه، پیچیدگی قالب، تعداد حفره، دستگاه و عوامل هزینه/زمان را برآورد می‌کنند. دستیار امکان‌سنجی یا برآورد می‌تواند گردش‌کار پولی باشد، به شرط برچسب‌گذاری فرض‌ها و کالیبراسیون با داده کارگاه.
 
-## 3. Legacy CAD understanding
-Many industrial workflows begin with an imported STEP/IGES file or imperfect model rather than a clean parametric source. Recognising geometry, reconstructing editable features, identifying missing dimensions and preparing a revision baseline could be a strong entry point.
+## ۳. فهم CAD قدیمی
+بسیاری از پروژه‌ها با فایل STEP/IGES یا مدل ناقص آغاز می‌شوند. شناخت هندسه، بازسازی featureهای قابل ویرایش و ثبت خط مبنا می‌تواند فرصت توسعه باشد.
 
-## 4. Design-to-tooling change propagation
-When the part changes, downstream tooling, drawings and checks must be revisited. A graph that identifies affected mould elements and re-runs relevant checks is a compelling platform capability.
+## ۴. انتشار تغییر از طراحی به قالب
+با تغییر قطعه، بخش‌هایی از قالب، نقشه و بررسی‌ها باید بازبینی شوند. گراف وابستگی می‌تواند موارد تحت تأثیر را نشان دهد.
 
-## 5. Tolerance and inspection planning
-Connect critical-to-quality dimensions, tolerances, measurement methods and inspection documentation. This creates a bridge from design intent to quality control, but requires standards and expert validation.
+## ۵. تلرانس و برنامه بازرسی
+اتصال ابعاد بحرانی، تلرانس‌ها، روش اندازه‌گیری و مستندات کنترل کیفیت به تعریف مهندسی.
 
-## 6. Workshop knowledge capture
-Experienced toolmakers carry tacit rules and preferences. Capture approved workshop standards, preferred mould bases/components, machine constraints and recurring design decisions as versioned, permissioned knowledge. Do not pretend generic internet knowledge can replace this.
+## ۶. ثبت دانش کارگاه
+ثبت استانداردها، قطعات ترجیحی، محدودیت ماشین و تصمیم‌های تکرارشونده متخصصان به‌صورت دانش نسخه‌دار و دارای مجوز.
 
-## 7. Supplier and machine capability graph
-Represent actual workshop machines, tool sizes, materials, process limits, suppliers and lead times. This could make manufacturability recommendations more realistic and support routing to the right production partner. Start as structured data, not a marketplace.
+## ۷. گراف تأمین‌کننده و قابلیت ماشین
+نمایش ماشین‌ها، ظرفیت‌ها، مواد، محدودیت‌ها، تأمین‌کننده و زمان تحویل؛ ابتدا به‌صورت داده ساختارمند، نه بازارگاه.
 
-## 8. Production feedback loop
-With permission, connect trial reports, dimensional inspection, defects and tool modifications back to the original design. This creates a learning loop from engineering intent to actual production outcomes.
+## ۸. حلقه بازخورد تولید
+اتصال گزارش آزمون، اندازه‌گیری، عیب و اصلاح قالب به طراحی اولیه با مجوز مشتری.
 
-## 9. Digital thread and traceability
-A persistent record from requirement → geometry → DFM → tooling → approval → revision → inspection. This may become the platform's central asset and enterprise value proposition.
+## ۹. ردپای دیجیتال محصول
+ثبت پیوسته نیازمندی ← هندسه ← DFM ← قالب ← تأیید ← نسخه ← بازرسی.
 
-## 10. Engineering workflow API
-Expose stable, auditable operations to existing CAD/PLM/ERP/quoting tools. API-first contracts are important, but a public API business should follow a proven human workflow.
+## ۱۰. API گردش‌کار مهندسی
+ارائه عملیات پایدار و قابل ممیزی به ابزارهای CAD/PLM/ERP و سیستم‌های برآورد. کسب‌وکار API عمومی باید پس از اثبات گردش‌کار انسانی شکل بگیرد.
 
-## Prioritisation rubric
-Score each opportunity from 1–5 on:
-- pain frequency;
-- cost of current workaround;
-- buyer urgency and budget;
-- repeatability across customers;
-- data availability;
-- technical feasibility in 6 months;
-- ability to validate objectively;
-- strategic fit with injection moulding;
-- defensibility after deployment.
+## معیار اولویت‌بندی
+هر فرصت از ۱ تا ۵ در این موارد ارزیابی شود: تکرار درد؛ هزینه راه‌حل فعلی؛ فوریت خریدار و بودجه؛ تکرارپذیری بین مشتریان؛ دسترسی به داده؛ امکان‌پذیری فنی در ۱۲ هفته نخست یا مسیر مرحله‌بندی‌شده روشن؛ امکان اعتبارسنجی عینی؛ تناسب با تز تزریق پلاستیک؛ و دفاع‌پذیری پس از استقرار.
 
-Do not prioritise an idea only because it is technically impressive.
+ایده صرفاً به‌خاطر جذابیت فنی اولویت نمی‌گیرد.

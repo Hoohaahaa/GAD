@@ -1,45 +1,48 @@
-# Funding plan — capital allocation and value per billion
+# برنامه سرمایه — ۳ میلیارد تومان / ۱۲ هفته
 
-## Funding principle
-Do not request the largest number simply because a programme advertises a large ceiling. Request a capital amount tied to a credible scope, team, runway, milestones and measurable value.
+## مبنا
 
-The previous working scenario used 3 billion toman as a six-month MVP/pilot planning envelope. It is a planning hypothesis, not a verified cost quote or an entitlement from any fund. Confirm programme terms, disbursement, equity/repayment, eligible costs and reporting requirements directly with the programme.
+درخواست برنامه‌ریزی‌شده ۳ میلیارد تومان برای یک دوره ۱۲ هفته‌ای است. ارقام این سند برآورد برنامه‌ریزی‌اند؛ استعلام حقوق، قرارداد، زیرساخت یا خدمات نیستند. پیش از تعهد هزینه باید تعداد نفرات، مدت همکاری، نرخ‌ها، مالیات/بیمه، نحوه پرداخت و شرایط برنامه تأیید شوند.
 
-## Illustrative 3B toman allocation
-| Category | Amount (million toman) | Share | Intended value |
-|---|---:|---:|---|
-| Core engineering/product team | 1,650 | 55% | CAD, AI/backend, product and integration capability |
-| Tooling/process expertise | 300 | 10% | Rules, review, workshop standards and engineering sign-off |
-| Compute/API/cloud | 240 | 8% | Model/API use, jobs, storage and development environments |
-| Prototypes and industrial tests | 300 | 10% | Physical/engineering validation and pilot iterations |
-| Customer discovery and field work | 150 | 5% | Workshop visits, data acquisition and pilot delivery |
-| Operations and contingency | 360 | 12% | Legal, administration, security and unforeseen costs |
-| **Total** | **3,000** | **100%** | |
+## تخصیص پیشنهادی
 
-These allocations must be replaced with actual quotes, salary assumptions and a month-by-month cash-flow model before a funding application.
+| بخش | مبلغ (میلیون تومان) | خروجی مورد انتظار |
+|---|---:|---|
+| تیم مهندسی و محصول | ۱٬۵۰۰ | ظرفیت ساخت نمونه محدود، مدیریت محصول و یکپارچه‌سازی |
+| متخصص قالب‌سازی | ۴۰۰ | تعریف قواعد، انتخاب نمونه، بازبینی و معیار پذیرش |
+| زیرساخت و ابزار | ۲۰۰ | محیط توسعه، ذخیره‌سازی امن، ابزارهای CAD/geometry و API در حد نیاز |
+| نمونه‌سازی و تست صنعتی | ۳۵۰ | داده آزمون مجاز، تست، رفت‌وآمد/نمونه و ارزیابی |
+| تحقیق میدانی و پایلوت | ۲۰۰ | مصاحبه، دسترسی به کارگاه و اجرای پایلوت محدود |
+| عملیات و ذخیره ریسک | ۳۵۰ | امور حقوقی/قراردادی، اداری، امنیت و هزینه پیش‌بینی‌نشده |
+| **جمع** | **۳٬۰۰۰** | |
 
-## Value per billion
-The funding narrative should state what capability each billion creates, not merely list expenses.
+## ابهام‌های لازم برای تبدیل به بودجه اجرایی
 
-A proposed milestone ladder:
-- **First 1B:** team and technical foundation; STEP pipeline, project graph, requirements capture, first parametric CAD proof and test harness.
-- **Second 1B:** injection-mould DFM module, explainable checks, drawing/report workflow, workshop-specific knowledge capture and engineer review.
-- **Third 1B:** pilot-ready workspace, selected mould-design assistance, integrations/export, customer pilots and measured performance report.
+- تعداد و سطح افراد تیم و زمان شروع همکاری؛
+- حقوق/حق‌الزحمه ماهانه و تعهدات قانونی؛
+- قرارداد متخصص قالب‌سازی و تعداد روزهای بازبینی؛
+- هزینه و مجوز ابزار CAD/geometry؛
+- هزینه ذخیره‌سازی و پردازش فایل‌های محرمانه؛
+- تعداد نمونه‌ها و هزینه دسترسی به کارگاه؛
+- مالیات، بیمه، هزینه انتقال و ریسک نوسان قیمت.
 
-These are proposed value milestones, not guaranteed deliverables. Re-plan if hiring or technical validation shows the scope is infeasible.
+تا زمان دریافت این اطلاعات، ارقام به‌عنوان برآورد برنامه‌ریزی باقی می‌مانند.
 
-## Larger rounds
-30B–50B only becomes defensible with evidence such as repeat customers, paid pilots converted to contracts, measurable engineering savings, reliable outputs, an experienced team, repeatable deployment and a credible expansion plan. A larger cheque should fund scaling a proven engine, not merely a larger speculative vision.
+## منطق مصرف سرمایه در سه دروازه
 
-## GPU and compute
-Do not buy expensive GPUs at the beginning by default. Benchmark:
-- hosted model/API costs;
-- geometry kernel workloads (often CPU-bound);
-- local inference needs and data sensitivity;
-- rendering/visualisation requirements;
-- simulation workloads, which may have separate compute requirements.
+- **دروازه اول — کشف و قفل دامنه:** تأمین زمان تیم و متخصص برای مصاحبه، فایل مجاز، انتخاب خانواده قطعه و آزمون امکان‌پذیری.
+- **دروازه دوم — اثبات فنی:** توسعه نمونه محدود، تست هندسه و بررسی‌ها، تولید گزارش و ثبت خطاها.
+- **دروازه سوم — پایلوت و تصمیم:** بازبینی متخصص، آزمون کارگاهی، مقایسه با روش فعلی و تصمیم ادامه/تغییر/توقف.
 
-Buy or lease GPU capacity only after measured workload, latency, privacy and total-cost comparisons. CAD kernels and engineering solvers are not interchangeable with generative AI GPU workloads.
+این دروازه‌ها نقاط کنترل‌اند، نه وعده پرداخت ماهانه یا تضمین تحویل قابلیت.
 
-## Budget governance
-Track monthly burn, runway, cost per pilot, API cost per project, engineering hours, milestone acceptance and contingency. Every material expense should map to a named capability or validation result.
+## ارزش مورد انتظار سرمایه
+
+هدف این سرمایه خرید GPU یا ساخت پلتفرم کامل نیست. هدف، کاهش ریسک سه فرضیه است:
+1. آیا فایل STEP و گردش‌کار هدف به‌اندازه کافی در دسترس‌اند؟
+2. آیا بررسی محدود DFM با ابزار موجود قابل اعتماد و قابل توضیح است؟
+3. آیا کارگاه برای این خروجی استفاده مجدد یا پرداخت را می‌پذیرد؟
+
+## حاکمیت بودجه
+
+هزینه واقعی، تعهد پرداخت، مانده، هزینه هر فایل/پایلوت، زمان مهندس، هزینه API و انحراف از بودجه ماهانه ثبت شود. هزینه‌ای که به قابلیت یا شواهد مشخصی وصل نیست، نیازمند توجیه مجدد است.

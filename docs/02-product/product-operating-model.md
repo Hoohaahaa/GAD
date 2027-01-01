@@ -1,37 +1,39 @@
-# GAD product operating model
+# مدل عملیاتی محصول GAD
 
-## One workspace, multiple engineering modes
-The user should not navigate a collection of unrelated mini-apps. GAD presents one project workspace and activates specialised modes as the project matures.
+## یک فضای کاری، چند حالت مهندسی
+در چشم‌انداز بلندمدت، GAD یک فضای کاری پروژه‌محور است که حالت‌های تخصصی را با بلوغ پروژه فعال می‌کند. این حالت‌ها به معنی قابلیت‌های ساخته‌شده فعلی نیستند.
 
-### Modes
-1. **Define:** requirements, intent, references, constraints and acceptance criteria.
-2. **Design:** geometry generation, parametric editing, assemblies and drawings.
-3. **Engineer:** material/process selection, DFM, tolerances and validation.
-4. **Tool:** mould architecture, core/cavity, parting, sliders/lifters, gates/runners, cooling and ejection.
-5. **Prepare:** BOM, manufacturing drawings, CAM handoff and documentation.
-6. **Connect:** APIs, PLM/ERP, suppliers, machine capabilities and production feedback.
+### حالت‌های آینده
+1. **Define:** نیازمندی، قصد، مرجع، محدودیت و معیار پذیرش.
+2. **Design:** تولید هندسه، ویرایش پارامتریک، مونتاژ و نقشه.
+3. **Engineer:** انتخاب ماده/فرایند، DFM، تلرانس و اعتبارسنجی.
+4. **Tool:** معماری قالب، core/cavity، parting، slider/lifter، gate/runner، cooling و ejection.
+5. **Prepare:** BOM، نقشه ساخت، تحویل CAM و مستندات.
+6. **Connect:** API، PLM/ERP، تأمین‌کننده، قابلیت ماشین و بازخورد تولید.
 
-## The project state machine
+## دامنه اجرایی ۱۲ هفته نخست
+نسخه اولیه فقط روی دریافت فایل STEP، کنترل اولیه فایل/هندسه، تعداد محدودی بررسی DFM قابل اعتبارسنجی و تولید گزارش شواهددار تمرکز دارد. حالت‌های Design، Tool، Prepare و Connect در این دوره تعهد محصول نیستند.
+
+## وضعیت پروژه در چشم‌انداز
 Draft → Requirements clarified → Concept → Geometry valid → Parametric → Engineering review → DFM reviewed → Tooling review → Production validated → Released.
 
-Transitions require evidence and may require human approval. A project can branch or return to an earlier state; no status is inferred solely from an AI response.
+هر انتقال نیازمند شواهد و در موارد مهم تأیید انسانی است. وضعیت پروژه صرفاً از پاسخ AI استنتاج نمی‌شود.
 
-## Agent model
-Specialised agents should be scoped to jobs:
-- Intent analyst
-- Geometry planner
-- CAD operator
-- DFM analyst
-- Tooling assistant
-- Drawing/documentation agent
-- Cost/quoting analyst
-- Change-impact analyst
-- Integration agent
+## مدل عامل‌ها در آینده
+- تحلیل‌گر قصد و نیازمندی؛
+- برنامه‌ریز هندسه؛
+- اپراتور CAD؛
+- تحلیل‌گر DFM؛
+- دستیار قالب؛
+- عامل نقشه و مستندات؛
+- تحلیل‌گر هزینه و برآورد؛
+- تحلیل‌گر اثر تغییر؛
+- عامل یکپارچه‌سازی.
 
-Agents share the project graph but have explicit tool permissions. High-risk actions require approval. Agent outputs must include structured results, evidence, uncertainty and next actions.
+عامل‌ها باید ابزار و مجوز محدود داشته باشند. خروجی آن‌ها شامل نتیجه ساختاریافته، شواهد، عدم قطعیت و اقدام بعدی است.
 
-## Human control
-Users can inspect the plan before execution, approve individual operations, compare alternatives, branch a design, undo changes and export a review package. A “one-click generate everything” experience is not a substitute for controllability.
+## کنترل انسانی
+کاربر باید بتواند برنامه را پیش از اجرا ببیند، عملیات را تأیید کند، نتیجه را رد یا اصلاح کند و گزارش بازبینی بگیرد. تولید یک‌کلیکی جایگزین کنترل‌پذیری نیست.
 
-## Product telemetry
-Track task completion, operation failures, human overrides, time per workflow, acceptance rate, rework and cost per project. Do not optimise for prompt volume or visually impressive outputs.
+## سنجه‌های محصول
+زمان انجام کار، شکست عملیات، override انسانی، زمان بازبینی، نرخ پذیرش یافته، استفاده مجدد و هزینه هر پروژه ثبت شود. بهینه‌سازی برای تعداد prompt یا جذابیت بصری هدف نیست.

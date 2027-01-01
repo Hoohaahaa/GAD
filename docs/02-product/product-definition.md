@@ -1,59 +1,78 @@
-# Product definition and user workflow
+# تعریف محصول — نسخه ۱۲ هفته‌ای و مسیر توسعه
 
-## Primary user
-Initially: a mould-design engineer or owner/engineer at a small-to-mid-sized injection-mould workshop. Secondary users include product manufacturers and industrial design/engineering offices.
+## وضعیت محصول
 
-## Core job
-“Help me turn a part brief or existing part into a manufacturability-reviewed, editable engineering definition and a reliable starting point for mould design — without losing the assumptions and decisions.”
+GAD در مرحله ایده و تعریف محصول است. هیچ MVP عملیاتی یا موتور اختصاصی DFM ساخته نشده است.
 
-## Project lifecycle
-1. **Create project:** text, voice, image, sketch, CAD upload or API.
-2. **Clarify intent:** GAD asks for missing functional, dimensional, material, process, volume, budget and quality requirements.
-3. **Create requirement record:** structured requirements with source, confidence, units and unresolved questions.
-4. **Choose manufacturing route:** compare candidate processes and explain trade-offs. Initially focus on injection moulding.
-5. **Generate design candidates:** geometry generated through deterministic CAD/geometry tools; AI proposes parameters and operations.
-6. **Edit and version:** conversational edits plus direct parameter/feature editing; every revision is diffable and reversible.
-7. **Run checks:** geometry validity, draft, wall thickness, undercuts, parting feasibility, shrinkage assumptions, gate/ejection considerations and other scoped checks.
-8. **Review:** human engineer accepts, rejects or modifies findings; unresolved risks remain visible.
-9. **Prepare tooling work:** progressively create parting surfaces, core/cavity concepts, mould layout and selected components.
-10. **Deliver:** CAD, drawings, reports, BOM and manufacturing documentation in supported formats.
-11. **Connect:** API/integrations to CAD, CAM, PLM, ERP, quoting and production tools.
+## کاربر و مشتری فرضی
 
-## MVP boundary
-The MVP should not claim universal text-to-product-to-mould automation. It should demonstrate one end-to-end workflow for a bounded class of plastic injection parts.
+- **کاربر روزانه:** مهندس طراحی قالب، مهندس محصول یا مسئول فنی کارگاه.
+- **خریدار احتمالی:** مالک یا مدیر کارگاه قالب‌سازی.
+- **مشتری اولیه فرضی:** کارگاه قالب‌سازی تزریق پلاستیک که فایل STEP قطعه را برای بررسی اولیه، برآورد یا شروع طراحی دریافت می‌کند.
 
-Candidate MVP:
-- Import STEP (and optionally native files only where licensed/API-supported).
-- Capture and structure part requirements.
-- Inspect/repair supported geometry.
-- Create or modify a limited set of parametric features.
-- Generate engineering drawings with human review.
-- Run a documented set of injection-mould DFM checks.
-- Produce a structured report with evidence, assumptions and severity.
-- Demonstrate a limited mould-design assist task selected with a partner workshop.
-- Export STEP, DXF/PDF drawings and project report.
+این نقش‌ها و مسئله خرید هنوز باید در مصاحبه‌ها تأیید شوند.
 
-## User-facing promise
-“From part intent to a manufacturing-aware engineering workflow — with editable geometry, traceable decisions and expert-controlled outputs.”
+## کار مورد انتظار
 
-## Not in MVP
-- Fully autonomous complex mould design.
-- Guaranteed simulation accuracy.
-- Direct unattended CNC execution.
-- Every material and manufacturing process.
-- Full replacement of SolidWorks, CATIA, NX, Creo, Rhino or Autodesk products.
-- Claims that an AI-generated design is certified or safe without required engineering approval.
+«وقتی فایل سه‌بعدی یک قطعه تزریق پلاستیک به دستم می‌رسد، کمکم کن بررسی اولیه تولیدپذیری را منظم، قابل توضیح و قابل پیگیری انجام بدهم؛ طوری که بدانم چه چیزی اندازه‌گیری شده، چه فرضی استفاده شده و کدام مورد هنوز به نظر متخصص نیاز دارد.»
 
-## Success measures
-Use baselines from customer discovery rather than invented targets:
-- Engineer-hours per part or revision.
-- Time from brief/STEP import to first reviewable CAD.
-- Number of manual iterations.
-- DFM issues detected before tooling.
-- Reported time-to-quote.
-- Percentage of generated features accepted without modification.
-- Rework, scrap or tool-change events where measurable.
-- Repeat usage and willingness to pay.
+## خروجی اول: DFM screening report
 
-## Product architecture principle
-The user should experience one coherent workspace, while underlying CAD, DFM, simulation and manufacturing capabilities remain modular services with explicit contracts.
+### ورودی‌های مورد انتظار
+- فایل STEP؛
+- واحد اندازه‌گیری و کنترل مقیاس؛
+- جهت یا فرض جهت خروج قالب، در صورت نیاز بررسی؛
+- نوع ماده و گرید، اگر معلوم باشد؛
+- فرایند و اطلاعات قطعه در حدی که مشتری می‌تواند ارائه کند؛
+- محدودیت‌ها و نیازمندی‌های خاص پروژه.
+
+نبود اطلاعات حیاتی باید در گزارش ثبت شود، نه اینکه سیستم آن‌ها را حدس بزند.
+
+### اجزای خروجی
+1. مشخصات فایل، واحد، مقیاس و وضعیت اعتبار هندسه؛
+2. خلاصه قطعه و محدوده تحلیل؛
+3. فهرست بررسی‌های انجام‌شده و روش آن‌ها؛
+4. یافته‌ها با محل هندسی، مقدار/مبنای تشخیص، شدت و توضیح؛
+5. فرضیات و داده‌های ورودی؛
+6. مواردی که بررسی نشده‌اند یا نیازمند ابزار/شبیه‌سازی دیگرند؛
+7. پیشنهاد اقدام و وضعیت بازبینی متخصص.
+
+### دامنه بررسی
+
+فهرست نهایی فقط پس از اثبات فنی قفل می‌شود. نامزدهای بررسی عبارت‌اند از:
+- کنترل فایل، واحد، مقیاس و سلامت اولیه هندسه؛
+- اندازه‌گیری‌های هندسی پایه و شناسایی نواحی/ویژگی‌های قابل استخراج؛
+- تحلیل شیب (draft) فقط با جهت خروج مشخص و روش اندازه‌گیری اعتبارسنجی‌شده؛
+- بررسی ضخامت دیواره فقط در محدوده‌ای که روش محاسبه روی نمونه‌های آزمون قابل اعتماد باشد؛
+- شناسایی نشانه‌های هندسی احتمالی زیر‌بُرش یا پیچیدگی خروج، به‌عنوان هشدار نیازمند بازبینی، نه حکم قطعی.
+
+بررسی gate، runner، cooling، weld line، air trap، warpage، filling، cycle time یا عملکرد واقعی قالب بدون مدل‌سازی و شبیه‌سازی معتبر، در نسخه اول ادعا نمی‌شود.
+
+## گردش‌کار کاربر
+
+1. ایجاد پروژه و بارگذاری فایل STEP؛
+2. تأیید واحد، مقیاس و اطلاعات فرایند؛
+3. مشاهده کنترل‌های اولیه فایل و هندسه؛
+4. اجرای فقط بررسی‌های پشتیبانی‌شده؛
+5. مشاهده یافته‌ها روی مدل و مطالعه توضیحات؛
+6. اصلاح ورودی یا ثبت سؤال در صورت ابهام؛
+7. بازبینی یافته‌ها توسط متخصص؛
+8. خروجی گرفتن از گزارش و ثبت وضعیت تأیید.
+
+## خارج از دامنه ۱۲ هفته
+
+- تولید متن/صدا/اسکچ به CAD؛
+- تولید یا ویرایش CAD پارامتریک؛
+- تولید خودکار نقشه مهندسی؛
+- طراحی کامل قالب، core/cavity، cooling، ejection یا runner؛
+- شبیه‌سازی کامل تزریق، warp یا cooling؛
+- اتصال production-ready به ERP/MES/PLM؛
+- پشتیبانی عمومی از همه مواد و فرایندها.
+
+## معیار ارزش
+
+در پایلوت، زمان انجام بررسی، تعداد یافته‌های تأییدشده، یافته‌های غلط/از‌دست‌رفته، زمان بازبینی متخصص، تکرار استفاده و تمایل به پرداخت ثبت می‌شود. هدف عددی قبل از خط مبنا تعیین نمی‌شود.
+
+## بلوغ خروجی
+
+گزارش DFM غربالگری‌شده، حتی پس از بازبینی، معادل تأیید کامل قطعه یا قالب برای تولید نیست. سطح بلوغ و مسئول تأیید باید در هر گزارش مشخص باشد.

@@ -1,71 +1,75 @@
-# Engineering feasibility and scope
+# امکان‌سنجی فنی و مرز دامنه
 
-## Reality check
-A compelling visual 3D model is not equivalent to an editable engineering model. An editable CAD model is not equivalent to a manufacturable part. A manufacturable part is not equivalent to a validated mould. A mould concept is not equivalent to a proven production tool.
+## اصل واقعیت‌سنجی
 
-GAD must make these maturity levels visible.
+نمایش سه‌بعدی زیبا، هندسه معتبر، مدل پارامتریک، قطعه مهندسی‌تعریف‌شده، بررسی DFM و قالب اعتبارسنجی‌شده، مراحل متفاوتی‌اند. GAD نباید آن‌ها را با یک برچسب «طراحی‌شده» یکی کند.
 
-## Maturity ladder
-- **L0 — Visual concept:** image or mesh for communication.
-- **L1 — Geometrically valid:** watertight/valid geometry within supported kernel checks.
-- **L2 — Parametric/editable:** features and parameters can be changed predictably.
-- **L3 — Engineering-defined:** dimensions, materials, tolerances, interfaces and requirements are explicit.
-- **L4 — Process-reviewed:** process-specific DFM checks completed with assumptions and findings.
-- **L5 — Tooling-reviewed:** mould/tool concept reviewed by a qualified engineer.
-- **L6 — Production-validated:** simulation, trial and measurement evidence meet agreed acceptance criteria.
+## سطح بلوغ مهندسی
 
-Never label L0–L4 output “production-ready”.
+- **L0 — مفهوم بصری:** تصویر یا mesh برای گفتگو.
+- **L1 — هندسه معتبر:** هندسه قابل خواندن و بررسی در محدوده ابزار.
+- **L2 — پارامتریک/قابل ویرایش:** feature و پارامتر قابل تغییر.
+- **L3 — تعریف مهندسی:** ابعاد، ماده، تلرانس، رابط و نیازمندی روشن.
+- **L4 — بازبینی فرایندی:** بررسی DFM با فرض‌ها و شواهد مشخص.
+- **L5 — بازبینی قالب:** مفهوم قالب توسط متخصص واجد صلاحیت بررسی شده.
+- **L6 — اعتبارسنجی تولید:** شبیه‌سازی، آزمون و اندازه‌گیری با معیار پذیرش توافق‌شده.
 
-## First process: plastic injection moulding
-Initial DFM checks to investigate with practitioners:
-- nominal wall thickness and variation;
-- draft angles;
-- ribs, bosses and transitions;
-- undercuts and side actions;
-- parting-line feasibility;
-- gate and runner implications;
-- weld/knit lines and air traps;
-- shrinkage and material assumptions;
-- cooling and cycle-time considerations;
-- ejection and deformation risks;
-- tolerance stack and critical dimensions.
+گزارش غربالگری اولیه به‌تنهایی سطح L4 کامل یا L6 نیست.
 
-The system must distinguish deterministic geometric checks from heuristic recommendations and simulation-dependent conclusions.
+## دامنه فنی ۱۲ هفته
 
-## Mould engineering scope
-Mould design includes more than subtracting a part into core and cavity. It can involve mould base selection, cavity count, layout, parting surfaces, inserts, sliders/lifters, gates/runners, cooling circuits, venting, ejection, guiding, clamping, machine compatibility, steel/material selection, machining strategy, tolerances and maintenance. These decisions depend on part geometry, resin, machine, volume, quality, cost and workshop conventions.
+### ورودی و کنترل اولیه
+- دریافت فایل STEP؛
+- تشخیص/تأیید واحد و مقیاس؛
+- بررسی قابلیت خواندن و سلامت پایه هندسه؛
+- ثبت خطاها، سطوح نامعتبر و موارد خارج از پشتیبانی.
 
-Therefore:
-- Start with one bounded family of parts and one partner workshop.
-- Capture the workshop's actual design standards and preferred components.
-- Build checklists and assisted design operations before claiming full automation.
-- Require engineer approval for critical tooling decisions.
-- Compare generated output against accepted historical designs and physical trials.
+### بررسی‌های نامزد
+هر بررسی فقط پس از آزمون با فایل‌های مرجع و تعیین خطای قابل قبول وارد دامنه می‌شود:
 
-## Die casting
-A later process module, not a toggle on injection moulding. It needs separate rules for alloy, thermal behaviour, die temperature, filling, solidification, porosity, venting, cooling, ejection, die strength and machine constraints.
+| بررسی | امکان بالقوه | شرط پذیرش |
+|---|---|---|
+| واحد، مقیاس، ابعاد کلی | نسبتاً محدود و قابل تعیین | تطبیق با فایل مرجع و کنترل دستی |
+| اعتبار اولیه هندسه | وابسته به kernel و نوع فایل | مجموعه تست با هندسه سالم/معیوب |
+| زاویه draft | نیازمند جهت خروج و تعریف سطوح | مقایسه با اندازه‌گیری CAD مرجع |
+| ضخامت دیواره | محاسبات پیچیده‌تر و حساس به توپولوژی | تست نمونه‌های معلوم و ثبت خطای اندازه‌گیری |
+| نشانه‌های undercut | تشخیص کامل دشوار و وابسته به جهت/هندسه | فقط هشدار محدود؛ تأیید متخصص |
+| ribs/bosses و انتقال ضخامت | تشخیص معنایی دشوار | ممکن است در نسخه اول دستی/نیمه‌خودکار بماند |
 
-## Ceramics and porcelain
-Potential future vertical, but not a simple extension of injection moulding. Shrinkage, moisture, drying, firing, glaze, deformation, mould material, casting/pressing process and kiln profile create a distinct engineering model. Founder experience is useful for discovery, not proof that the current platform should include it in MVP.
+### موارد خارج از ادعای نسخه اول
+پرکردن قالب، خطوط جوش، تله هوا، تابیدگی، خنک‌کاری و زمان سیکل نیازمند شبیه‌سازی و شرایط مرزی معتبرند. نتیجه این موارد از یک چک‌لیست هندسی ساده قابل استنتاج قطعی نیست.
 
-## Garment patterns
-Do not include garment pattern generation in GAD's initial product scope. It has different users, geometry, body measurement, grading, fabric behaviour and production workflows. Keep it as a separate opportunity, not a feature that dilutes the industrial tooling thesis.
+## معماری پیشنهادی برای نمونه اولیه
 
-## Build-versus-integrate
-- Use an established geometry kernel rather than writing a CAD kernel.
-- Evaluate open-source and commercial CAD automation options with licensing review.
-- Use external solvers where appropriate; build adapters and workflow intelligence.
-- Build GAD's differentiation in intent, project graph, process knowledge, orchestration, validation UX and workflow integration.
-- Do not train a foundation model or custom geometry model before data and evaluation justify it.
+1. **File intake:** دریافت فایل و ثبت متادیتا؛
+2. **Geometry adapter:** استفاده از ابزار/کتابخانه موجود پس از ارزیابی پایداری و مجوز؛
+3. **Check runner:** اجرای بررسی‌های مستقل با ورودی و خروجی مشخص؛
+4. **Evidence model:** نگهداری مقدار، واحد، روش، نسخه قاعده و ارجاع هندسی؛
+5. **Report generator:** تولید گزارش و فهرست محدودیت‌ها؛
+6. **Human review:** تأیید، رد یا اصلاح یافته‌ها توسط متخصص.
 
-## Technical spikes
-1. STEP import, topology inspection and robust export.
-2. Scripted parametric feature generation for a narrow part family.
-3. Conversational edit mapped to explicit parameter/feature operations.
-4. Draft and wall-thickness checks with explainable evidence.
-5. One mould-assist workflow agreed with a workshop.
-6. Drawing generation and revision comparison.
-7. Benchmark on permissioned historical parts and engineer-reviewed expected results.
+این معماری مفهومی است؛ انتخاب kernel، زبان، vendor یا stack تا زمان بررسی فنی و حقوقی قطعی نیست.
 
-## Acceptance criteria
-Each spike must have reproducible test files, expected outputs, failure cases, runtime measurement, human review and a documented limitation list.
+## آزمایش‌های فنی اولویت‌دار
+
+1. STEP import/export و تشخیص واحد/مقیاس؛
+2. هندسه مرجع برای کنترل اعتبار و اندازه‌گیری پایه؛
+3. draft analysis با جهت خروج معلوم؛
+4. wall-thickness analysis روی چند نمونه مرجع با مقدار معلوم؛
+5. نمایش یافته روی مدل و اتصال به گزارش؛
+6. مقایسه خروجی با نظر دو متخصص یا یک متخصص و مرجع CAD، در صورت امکان.
+
+هر آزمایش باید فایل ورودی مجاز، نتیجه مورد انتظار، نتیجه واقعی، محدودیت، زمان اجرا و بازبینی انسانی داشته باشد.
+
+## معیار توقف فنی
+
+اگر تا پایان هفته ششم نتوان حداقل دو بررسی هندسی را با تکرارپذیری و خطای قابل قبول روی نمونه‌های مرجع نشان داد، دامنه باید به گزارش نیمه‌دستی/کارشناس‌یار محدود شود؛ نه اینکه برای حفظ وعده، دقت ادعا شود.
+
+اگر دریافت فایل واقعی یا متخصص بازبین ممکن نباشد، پایلوت صنعتی ادعا نمی‌شود.
+
+## خرید یا ساخت
+
+- CAD kernel جدید از صفر ساخته نمی‌شود.
+- ابزار هندسی موجود با بررسی مجوز، API، هزینه و امکان استقرار ارزیابی می‌شود.
+- مدل زبانی برای تفسیر ورودی، توضیح و هماهنگی استفاده می‌شود، نه برای اندازه‌گیری دقیق هندسه.
+- مدل اختصاصی یا GPU گران‌قیمت بدون benchmark و نیاز اثبات‌شده خریداری/آموزش داده نمی‌شود.

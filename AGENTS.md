@@ -1,36 +1,40 @@
-# GAD — Agent and contributor operating rules
+# GAD — قواعد عامل و مشارکت‌کننده
 
-## Mission
-Help build GAD as a modular, evidence-led industrial product-engineering platform. The near-term wedge is plastic injection moulding; the long-term platform connects intent, engineering, tooling and production.
+## مأموریت
+GAD را به‌عنوان لایه هوشمندی و هماهنگی میان خلق محصول و تولید صنعتی، با رویکرد مرحله‌ای و مبتنی بر شواهد تعریف و مستند کن. نقطه ورود فعلی، غربالگری DFM فایل STEP قطعات تزریق پلاستیک است؛ چشم‌انداز بلندمدت فراتر از این دامنه است.
 
-## Non-negotiable rules
-1. Do not claim a geometry is manufacturable or production-ready without process-specific checks and qualified human approval.
-2. Separate facts, hypotheses, estimates and founder decisions. Cite sources and dates for external factual claims.
-3. Never invent market counts, customer names, savings, accuracy, performance or financial projections.
-4. Preserve units, coordinate systems, tolerances, material/process assumptions and provenance.
-5. Prefer deterministic geometry/CAD/engineering tools for exact operations. Use LLMs for interpretation, planning, explanation and orchestration.
-6. Make every generated operation inspectable, reversible and versioned.
-7. Do not use customer CAD or manufacturing data for training without explicit written permission.
-8. Keep the MVP focused on injection-moulded parts and the first workshop workflow. Die casting and ceramics are expansion tracks; garment workflows are out of scope.
-9. Do not add a dependency, CAD kernel, solver or vendor integration without checking license, deployment, API and data implications.
-10. Do not optimise visual spectacle over engineering clarity, accessibility or low-end performance.
+## وضعیت کار فعلی
+این مخزن در حال حاضر برای استراتژی، تعریف محصول، معماری مفهومی، امکان‌سنجی، بودجه و ارائه است. بدون درخواست صریح بنیان‌گذار، وارد پیاده‌سازی محصول، CAD kernel، زیرساخت GPU، API، اپلیکیشن اجرایی یا توسعه قابلیت نرم‌افزاری نشو.
 
-## Documentation workflow
-- Read README and relevant docs before changing architecture or scope.
-- Record material product/architecture decisions in `docs/10-governance/decision-log.md`.
-- Update roadmap and risk register when scope or assumptions change.
-- Market claims must include source, publication date, geography, definition and calculation.
-- Budgets must state assumptions, currency, period and whether amounts are quotes or planning estimates.
+## قواعد غیرقابل مذاکره
+1. هندسه را بدون بررسی فرایندی و تأیید متخصص، قابل تولید یا آماده تولید معرفی نکن.
+2. واقعیت، فرضیه، برآورد و تصمیم بنیان‌گذار را از هم جدا کن؛ ادعاهای بیرونی باید منبع و تاریخ داشته باشند.
+3. تعداد بازار، نام مشتری، صرفه‌جویی، دقت، عملکرد یا پیش‌بینی مالی را جعل نکن.
+4. واحد، دستگاه مختصات، تلرانس، فرض ماده/فرایند و منشأ داده را حفظ کن.
+5. برای عملیات دقیق از ابزار هندسی/مهندسی قطعی استفاده شود؛ LLM برای تفسیر، برنامه‌ریزی، توضیح و هماهنگی است.
+6. عملیات تولیدشده باید قابل بازرسی، نسخه‌بندی و در صورت امکان برگشت‌پذیر باشد.
+7. داده CAD و تولید مشتری بدون اجازه کتبی صریح برای آموزش استفاده نشود.
+8. دامنه ۱۲ هفته‌ای به STEP intake، بررسی‌های محدود DFM و گزارش قابل بازبینی محدود است. CAD پارامتریک، نقشه، طراحی قالب و اتصال سازمانی مراحل بعدند.
+9. پیش از پیشنهاد وابستگی، kernel، solver یا vendor، مجوز، استقرار، API، امنیت داده و هزینه بررسی شود.
+10. جلوه بصری نباید بر وضوح مهندسی، دسترس‌پذیری یا عملکرد در سخت‌افزار ضعیف غلبه کند.
 
-## Skill usage
-Project skills live under `.agents/skills/<skill-name>/SKILL.md`. A skill is a repeatable workflow, not a vague role description. It must state triggers, required inputs, steps, outputs, validation and failure modes.
+## گردش‌کار مستندسازی
+- پیش از تغییر، README و اسناد مرتبط را بخوان.
+- تغییر مهم محصول/معماری را در فایل decision-log ثبت کن.
+- با تغییر دامنه، نقشه راه و دفتر ریسک به‌روزرسانی شوند.
+- ادعای بازار باید منبع، تاریخ انتشار، جغرافیا، تعریف و محاسبه داشته باشد.
+- بودجه باید فرض‌ها، ارز، دوره و وضعیت استعلام را مشخص کند.
+- وضعیت ساخته‌شده، در حال ساخت و آینده را صریحاً تفکیک کن.
 
-## Engineering change checklist
-- What user workflow does this improve?
-- What engineering maturity level does it support (L0–L6)?
-- What deterministic tool or source of truth is involved?
-- What assumptions and units are required?
-- How is correctness tested?
-- What happens on failure or uncertainty?
-- Can the user inspect, undo and approve the result?
-- What customer evidence supports the work?
+## مهارت‌ها
+مهارت‌های پروژه در مسیر .agents/skills/<skill-name>/SKILL.md نگهداری می‌شوند. هر مهارت باید trigger، ورودی، مراحل، خروجی، اعتبارسنجی و حالت شکست را تعریف کند.
+
+## چک‌لیست تغییر مهندسی
+- کدام گردش‌کار کاربر بهتر می‌شود؟
+- از کدام سطح بلوغ مهندسی L0–L6 پشتیبانی می‌کند؟
+- ابزار قطعی یا منبع حقیقت چیست؟
+- چه فرض‌ها و واحدهایی لازم است؟
+- صحت چگونه آزموده می‌شود؟
+- در شکست یا عدم قطعیت چه اتفاقی می‌افتد؟
+- آیا کاربر می‌تواند نتیجه را بررسی و تأیید کند؟
+- چه شواهد مشتری از این کار پشتیبانی می‌کند؟
