@@ -1,30 +1,44 @@
-# Decision log
+# دفتر ثبت تصمیم‌ها
 
-Status labels: **Confirmed** = explicitly chosen by founder; **Proposed** = current recommendation; **Open** = unresolved.
+وضعیت‌ها: **تأییدشده** = تصمیم فعلی بنیان‌گذار؛ **پیشنهادی** = مسیر کاری پیشنهادی؛ **باز** = نیازمند شواهد یا تصمیم.
 
-| ID | Decision | Status | Notes |
+| شناسه | تصمیم | وضعیت | توضیح |
 |---|---|---|---|
-| D-001 | Repository/project codename is GAD | Confirmed | Final brand expansion not validated |
-| D-002 | Long-term vision is a platform from intent to manufacturable industrial product | Confirmed | Includes future API and production-system connectivity |
-| D-003 | Initial process is plastic injection moulding | Confirmed | First narrow process wedge |
-| D-004 | First paying-customer hypothesis is mould-making workshop | Confirmed | Validate through interviews |
-| D-005 | First outputs are parametric CAD and engineering drawings | Confirmed | Followed by mould design and manufacturing documentation |
-| D-006 | Die casting is a future target | Confirmed | Separate process module |
-| D-007 | Ceramics/porcelain are possible future verticals | Open | Do not include in MVP |
-| D-008 | Garment pattern generation is outside GAD MVP | Proposed | Separate opportunity/product |
-| D-009 | Product should use existing CAD/geometry capabilities where sensible | Proposed | Avoid building a kernel from scratch |
-| D-010 | AI should orchestrate deterministic engineering tools with human review | Proposed | No unverified autonomous production release |
-| D-011 | Interface direction: WebGL/particle/field/gravity + Swiss editorial engineering UI | Confirmed | Effects must serve function and performance |
-| D-012 | Initial budget planning envelope is 3B toman | Proposed | Requires actual quotes and programme verification |
-| D-013 | “Value per billion” should map funding to engineering capability and milestones | Confirmed | Central funding narrative |
-| D-014 | Six-month MVP/pilot planning horizon | Proposed | Reassess after discovery and technical spikes |
+| D-001 | نام پروژه/کدنیم GAD است | تأییدشده | نام نهایی برند هنوز جداگانه اعتبارسنجی نشده |
+| D-002 | چشم‌انداز، لایه هوشمندی میان خلق محصول و تولید صنعتی است | تأییدشده | شامل ارتباط آینده با سیستم‌های مهندسی و تولید |
+| D-003 | فرایند اولیه، تزریق پلاستیک است | تأییدشده | سایر فرایندها خارج از نسخه اول |
+| D-004 | مشتری اولیه فرضی، کارگاه قالب‌سازی است | تأییدشده | باید با مصاحبه تأیید شود |
+| D-005 | خروجی اول، غربالگری DFM فایل STEP و گزارش قابل بازبینی است | تأییدشده | CAD پارامتریک و نقشه مهندسی به مرحله بعد منتقل شدند |
+| D-006 | دایکست مسیر توسعه آینده است | تأییدشده | ماژول فرایندی مستقل |
+| D-007 | چینی/سرامیک فرصت آینده است | باز | خارج از MVP |
+| D-008 | تولید الگوی پوشاک خارج از دامنه GAD است | پیشنهادی | فرصت مستقل |
+| D-009 | از ابزار و kernel موجود استفاده شود | پیشنهادی | ساخت kernel از صفر در دامنه نیست |
+| D-010 | AI ابزارهای مهندسی قطعی را هماهنگ کند و انسان بازبین باشد | پیشنهادی | خروجی بدون تأیید مجاز به تولید نیست |
+| D-011 | زبان بصری: Swiss editorial و دیاگرام مهندسی خوانا | تأییدشده | جلوه بصری تابع وضوح و عملکرد است |
+| D-012 | سقف برنامه‌ریزی سرمایه ۳ میلیارد تومان است | پیشنهادی | برای ۱۲ هفته؛ نیازمند استعلام و شرایط رسمی |
+| D-013 | مصرف سرمایه باید به قابلیت و شواهد قابل سنجش وصل شود | تأییدشده | نه صرفاً فهرست هزینه |
+| D-014 | افق برنامه اولیه ۱۲ هفته است | تأییدشده | ادامه مسیر پس از Gate هفته ۱۲ تصمیم‌گیری می‌شود |
 
-## Change control
-For every material change, record:
-- decision ID;
-- date;
-- previous assumption;
-- new decision;
-- evidence and source;
-- impact on product, architecture, timeline and budget;
-- owner and next review date.
+## تغییرات ۱ ژانویه ۲۰۲۷
+
+### D-005 — تغییر خروجی اول
+- **فرض قبلی:** CAD پارامتریک و نقشه مهندسی به‌عنوان اولین خروجی.
+- **تصمیم جدید:** غربالگری DFM فایل STEP و گزارش قابل بازبینی.
+- **دلیل:** محدود کردن ریسک فنی و زمان، ایجاد خروجی قابل ارزیابی و نزدیک‌تر کردن نمونه به گردش‌کار کارگاه.
+- **اثر:** CAD پارامتریک، ویرایش گفتگویی و طراحی قالب به مراحل بعد منتقل می‌شوند.
+- **نیاز شواهد:** آزمون هندسه، بازبینی متخصص و فایل واقعی مجاز.
+
+### D-012 — بازتعریف بودجه
+- **فرض قبلی:** بودجه ۳ میلیارد برای افق شش‌ماهه.
+- **تصمیم جدید:** ۳ میلیارد تومان به‌عنوان برآورد برنامه‌ریزی ۱۲ هفته‌ای.
+- **اثر:** بودجه و زمان‌بندی باید با نفرات، دستمزد، مجوز و هزینه واقعی تطبیق داده شوند.
+- **وضعیت:** برآورد است، نه استعلام.
+
+### D-014 — کوتاه‌کردن افق برنامه
+- **فرض قبلی:** برنامه MVP/pilot حدود ۲۴ هفته.
+- **تصمیم جدید:** برنامه اعتبارسنجی و نمونه محدود ۱۲ هفته.
+- **اثر:** فازهای بعدی به «پس از دوره» منتقل می‌شوند؛ تکمیل پلتفرم در ۱۲ هفته وعده داده نمی‌شود.
+
+## کنترل تغییر
+
+هر تغییر مهم باید شامل تاریخ، فرض قبلی، تصمیم جدید، شواهد، اثر بر محصول/زمان/بودجه و اقدام بعدی باشد. تاریخچه تصمیم‌ها حذف یا بازنویسی نشود.

@@ -1,43 +1,55 @@
-# GAD — Vision and product thesis
+# GAD — چشم‌انداز و مسیر محصول
 
-## One-line definition
-GAD is an AI-native industrial product-engineering platform that converts human intent and engineering inputs into traceable, editable, manufacturable product definitions, and progressively connects those definitions to tooling and production.
+## تعریف یک‌خطی
 
-## The ambition
-The long-term ambition is a general system between the person who wants to make something and the industrial systems that make it. A user can describe a product in natural language, attach images/sketches/CAD, specify function, material, process, budget and production volume, then iteratively converge on an engineered design. GAD keeps manufacturing constraints active from the beginning rather than checking them only after a shape has been generated.
+GAD یک لایه هوشمندی و هماهنگی برای اتصال قصد محصول، اطلاعات مهندسی و گردش‌کارهای تولید صنعتی است. هدف بلندمدت آن حفظ زمینه و ارتباط میان نیازمندی‌ها، هندسه، تصمیم‌ها، محدودیت‌های ساخت، ابزار، تأمین و تولید است.
 
-The platform may ultimately expose its capabilities as:
-1. A human-facing engineering workspace.
-2. A set of specialised engineering agents and services.
-3. An API for other software, engineering teams and production systems.
-4. A workflow/orchestration layer connecting CAD, CAE, CAM, PLM, ERP, quoting and shop-floor systems.
+## چشم‌انداز بلندمدت
 
-## The product is not
-- Not merely text-to-image or text-to-3D.
-- Not a replacement for every CAD/CAE/CAM package on day one.
-- Not an autonomous engineer whose output can be trusted without verification.
-- Not a marketplace or generic chatbot as its primary value proposition.
-- Not a universal manufacturing platform in its first release.
+در تصویر نهایی، کاربر بتواند با متن، صدا، تصویر، اسکچ یا فایل مهندسی، تعریف یک محصول را آغاز کند؛ نیازمندی‌ها و محدودیت‌ها ساختارمند شوند؛ هندسه و تصمیم‌های مهندسی به‌صورت قابل ویرایش توسعه یابند؛ تولیدپذیری بررسی شود؛ و اطلاعات لازم برای قالب‌سازی، تأمین و تولید به‌تدریج آماده و به سیستم‌های موجود متصل شوند.
 
-## Core differentiation hypotheses
-1. **Manufacturing-aware intent capture:** process, material, tolerance, volume, cost and functional constraints are structured before geometry is committed.
-2. **Persistent engineering context:** requirements, geometry, decisions, checks, revisions and manufacturing knowledge share a traceable project model.
-3. **Editability and design intent:** output is not only a mesh; it preserves parameters, features, constraints and revision history where the selected CAD backend supports them.
-4. **Process-specific reasoning:** DFM and tooling logic is tied to actual manufacturing processes and explicit rules.
-5. **Human-in-the-loop validation:** uncertainty, assumptions, failures and approvals are visible.
-6. **Interoperability:** open engineering formats and integrations reduce lock-in and fit existing workshops.
+این چشم‌انداز شامل چند سطح محصول است:
+1. فضای کاری انسانی برای تعریف و توسعه محصول؛
+2. خدمات تخصصی و agentهای مهندسی با ابزار و مجوز محدود؛
+3. مدل زمینه محصول شامل نیازمندی، هندسه، تصمیم، نسخه و شواهد؛
+4. لایه هماهنگی گردش‌کار و اثر تغییر؛
+5. اتصال به CAD/CAE/CAM، PLM/PDM، ERP/MES و شبکه صنعتی.
 
-## Initial wedge
-Plastic injection-moulded components, with independent mould-making workshops as the first customer hypothesis. First deliverables are editable CAD and drawings, then DFM and selected mould-design tasks. Full mould automation is a long-term objective, not an MVP claim.
+## نقطه ورود واقعی
 
-## Expansion logic
-- Injection moulding: initial process and learning loop.
-- Die casting: adjacent tooling/process family after process-specific expertise and validation.
-- Ceramics/porcelain: evaluate separately; tooling, shrinkage, firing, material behaviour and process chain differ substantially.
-- Other processes: add only when a repeatable customer problem, data access, engineering rules and economic case exist.
+**نقطه ورود ۱۲ هفته‌ای: غربالگری DFM فایل STEP قطعات تزریق پلاستیک و تولید گزارش شواهددار.**
 
-## Founder fit
-The founder brings industrial-design education and exposure to porcelain/ceramics, plastic injection, printing and packaging, plus approximately five years of UI/UX/product-design work. This supports product discovery, workflow design and access to manufacturing conversations. It does not substitute for a qualified mechanical/tooling engineering team.
+این انتخاب به معنای کوچک‌شدن چشم‌انداز نیست؛ یک فرضیه ورود است که باید از نظر دسترسی به داده، امکان‌پذیری فنی و تمایل به پرداخت آزموده شود.
 
-## Strategic principle
-**Every major capability must earn its place through a customer workflow, a measurable engineering outcome, and a validation method.**
+## مسیر توسعه
+
+- **مرحله اول:** STEP intake، کنترل واحد و هندسه، بررسی محدود DFM، گزارش قابل بازبینی.
+- **مرحله دوم:** توسعه بررسی‌ها، ثبت نیازمندی و قیود، گردش‌کار اصلاح و مقایسه نسخه‌ها.
+- **مرحله سوم:** CAD پارامتریک و تولید نقشه در محدوده‌ای که ابزار و اعتبارسنجی اجازه می‌دهد.
+- **مرحله چهارم:** کمک مرحله‌ای به طراحی قالب و مستندات ساخت.
+- **مرحله پنجم:** اتصال به تأمین‌کننده‌ها، هزینه، کیفیت و سیستم‌های عملیاتی.
+
+## تمایزهای مورد آزمون
+
+1. **زمینه مهندسی پایدار:** نگهداری ارتباط نیازمندی، فایل، یافته، تصمیم و نسخه.
+2. **بررسی قابل توضیح:** هر یافته باید منبع، روش، فرض و محدودیت داشته باشد.
+3. **ترکیب AI و ابزار قطعی:** مدل زبانی برای تفسیر و توضیح؛ ابزار هندسی/مهندسی برای اندازه‌گیری و محاسبه.
+4. **کنترل انسانی:** متخصص بتواند نتیجه را بپذیرد، رد کند یا اصلاح کند.
+5. **همکاری با ابزار موجود:** GAD قرار نیست در شروع جایگزین CAD/CAE یا PLM شود.
+
+این موارد مزیت اثبات‌شده نیستند؛ فرضیه‌هایی هستند که باید در پایلوت و مقایسه با گردش‌کار فعلی آزموده شوند.
+
+## مسیرهای توسعه فرایندی
+
+- تزریق پلاستیک: فرایند اولیه.
+- دایکست: مسیر توسعه جداگانه با قواعد و اعتبارسنجی مختص آلیاژ و فرایند.
+- چینی و سرامیک: فرصت مستقل آینده، نه افزونه ساده تزریق پلاستیک.
+- سایر فرایندها: فقط با مسئله تکرارشونده، متخصص، داده و منطق اقتصادی.
+
+## تناسب بنیان‌گذار و شکاف تیم
+
+تجربه طراحی صنعتی، مواجهه نزدیک با چند محیط تولید و حدود پنج سال فعالیت در طراحی محصول دیجیتال، زمینه مناسبی برای کشف مسئله و طراحی تجربه کاربر فراهم می‌کند. این تجربه جایگزین مهندس مکانیک، متخصص هندسه/CAD یا مهندس قالب نیست. جذب و همکاری با این تخصص‌ها پیش‌شرط اجرای نسخه اولیه است.
+
+## اصل راهبردی
+
+**هر قابلیت باید با یک گردش‌کار مشتری، خروجی قابل سنجش و روش اعتبارسنجی مشخص توجیه شود.**

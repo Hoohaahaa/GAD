@@ -1,73 +1,61 @@
-# Iran market — customer discovery and sizing method
+# بازار ایران — کشف مشتری و روش اندازه‌گیری
 
-## Do not invent the market
-No reliable, current count of Iranian injection-mould workshops, active tooling engineers, addressable CAD seats or annual spend has yet been established in this project. A confident market number must be built from traceable sources and bottom-up fieldwork, not guessed from a global CAD market headline.
+## وضعیت شواهد
 
-## First customer segment
-Independent plastic injection mould-making workshops that:
-- design or modify moulds in-house;
-- use CAD routinely;
-- handle repeated part families or customer revisions;
-- have a bottleneck in design, DFM review, documentation or quoting;
-- can share representative files under an agreement;
-- have an owner/manager able to approve a paid pilot.
+در حال حاضر تعداد قابل اتکای کارگاه‌های قالب‌سازی تزریق پلاستیک ایران، بودجه نرم‌افزار و خدمات مهندسی آن‌ها و تمایلشان به خرید DFM در این پروژه تأیید نشده است. بنابراین عدد TAM/SAM/SOM قطعی ارائه نمی‌شود.
 
-Second segment: plastic part manufacturers with internal product/tooling engineering. Third: engineering/design offices.
+## فرضیه مشتری اولیه
 
-## Discovery plan
-Conduct 12–20 structured interviews as an initial research target, not a market statistic:
-- 8–12 mould workshops;
-- 3–5 plastic part manufacturers;
-- 1–3 CAD/CAE service providers or experienced independent engineers.
+کارگاه قالب‌سازی تزریق پلاستیک که:
+- فایل سه‌بعدی قطعه را از مشتری دریافت می‌کند؛
+- بررسی اولیه تولیدپذیری یا آماده‌سازی شروع طراحی قالب بخشی از کار آن است؛
+- از CAD استفاده می‌کند و بازبینی فنی درون مجموعه دارد؛
+- حاضر است یک فایل نمونه با مجوز و اطلاعات کافی برای ارزیابی ارائه کند؛
+- مدیر یا مالک آن اختیار تصمیم درباره پایلوت پولی دارد.
 
-For each interview capture:
-1. Typical projects and part families.
-2. Current CAD/CAE/CAM software and versions.
-3. Who designs the part and who designs the mould.
-4. Hours spent on each stage.
-5. Most common revision causes.
-6. DFM issues found late.
-7. Quoting process and delays.
-8. Data/file formats and willingness to share.
-9. Cost of rework, delay or tool modification.
-10. What they would pay to solve one specific workflow.
-11. Security, hosting and IP constraints.
-12. Who signs off and accepts liability.
+## پرسش‌های مصاحبه
 
-## Bottom-up TAM/SAM/SOM
-Build separate estimates for:
-- annual spend on CAD/engineering software and services;
-- mould design and engineering services;
-- addressable DFM/quoting/documentation workflows;
-- potential subscription/API revenue for GAD.
+1. فایل STEP در چه مرحله‌ای و از چه کسی دریافت می‌شود؟
+2. چه کسی بررسی اولیه قطعه را انجام می‌دهد؟
+3. بررسی فعلی شامل چه مواردی است و از چه ابزارهایی استفاده می‌شود؟
+4. برای هر قطعه یا بازبینی چند ساعت صرف می‌شود؟
+5. چه ایرادهایی معمولاً دیر تشخیص داده می‌شوند؟
+6. چه چیزهایی باعث اصلاح قالب یا تأخیر می‌شوند؟
+7. کدام یافته‌ها قابل اندازه‌گیری و کدام وابسته به تجربه‌اند؟
+8. چه اطلاعاتی از ماده، دستگاه، حجم و تلرانس معمولاً موجود است؟
+9. چه نوع گزارش یا خروجی برای کارگاه مفید است؟
+10. چه کسی هزینه ابزار یا خدمات را تأیید می‌کند؟
+11. چه شرایطی برای به‌اشتراک‌گذاری فایل محرمانه لازم است؟
+12. برای کدام خروجی حاضرند پول بدهند و چه جایگزینی اکنون دارند؟
 
-Do not add these categories together if they overlap.
+## برنامه کشف اولیه
 
-Suggested formulas:
-- **TAM:** number of relevant businesses × realistic annual spend per business for the defined category.
-- **SAM:** TAM subset with compatible process, software, connectivity, purchasing power and workflow fit.
-- **SOM:** named reachable accounts × realistic conversion × expected annual contract value, constrained by sales capacity.
+اهداف تحقیق، نه داده بازار:
+- ۸ تا ۱۲ مصاحبه با کارگاه قالب‌سازی؛
+- ۳ تا ۵ مصاحبه با تولیدکننده قطعه پلاستیکی؛
+- ۱ تا ۳ گفت‌وگو با مهندس مستقل یا ارائه‌دهنده خدمات CAD/CAE؛
+- تهیه فهرست ۳۰ تا ۵۰ حساب هدف برای راستی‌آزمایی؛
+- تلاش برای دسترسی به ۳ تا ۵ فایل نمونه با مجوز، بدون فرض قطعی بودن دسترسی.
 
-Show low/base/high scenarios and identify every assumption.
+## روش ثبت داده
 
-## Data sources to investigate
-- Iran national statistics and industrial establishment datasets.
-- Ministry of Industry, Mine and Trade and relevant provincial industry directories.
-- Chamber of Commerce and plastics/polymers associations.
-- Exhibition exhibitor lists and industrial park directories.
-- Supplier and machinery distributor customer networks.
-- Direct workshop mapping and phone verification.
+برای هر گفت‌وگو، تاریخ، نقش مصاحبه‌شونده، نوع مجموعه، گردش‌کار فعلی، ابزارها، زمان، هزینه/اثر، فایل قابل دسترس، مسئله پرتکرار، راه‌حل جایگزین و تمایل به پایلوت ثبت شود. نظر یک فرد به‌عنوان واقعیت کل بازار تعمیم داده نشود.
 
-Secondary sources should be used to cross-check, not replace field validation.
+## TAM / SAM / SOM
 
-## First 30-day discovery outputs
-- Verified list of 30–50 target accounts (research target, not claimed market size).
-- 12–20 interviews.
-- 3–5 permissioned sample projects if possible.
-- A quantified baseline for one workflow.
-- Two candidate paid-pilot proposals.
-- A documented buyer, user and approver map.
+- **TAM:** تعداد کسب‌وکارهای مرتبط × هزینه سالانه واقعی در دسته مشخص.
+- **SAM:** زیرمجموعه‌ای که فرایند، ابزار، دسترسی و توان خرید متناسب دارد.
+- **SOM:** حساب‌های مشخص و قابل دسترس × نرخ تبدیل واقع‌بینانه × ارزش قرارداد سالانه، محدود به ظرفیت فروش.
 
-## Go/no-go signals
-Positive: repeated pain, measurable hours/rework, file access, champion, paid-pilot interest, repeated workflow.
-Negative: every job is unique, no permission to access files, no measurable cost, no budget owner, or output requires more manual work than current process.
+هر سناریو باید پایین/میانه/بالا، منبع، تاریخ، تعریف و فرض‌های محاسبه را نشان دهد. دسته‌های نرم‌افزار، خدمات قالب‌سازی و خدمات DFM در صورت هم‌پوشانی با هم جمع نشوند.
+
+## منابع قابل بررسی
+
+آمار رسمی واحدهای صنعتی، وزارت صمت، شهرک‌های صنعتی، اتاق بازرگانی، انجمن‌های پلاستیک و پلیمر، فهرست نمایشگاه‌ها، شبکه فروشندگان ماشین‌آلات و تماس مستقیم با کارگاه‌ها. فهرست‌های آنلاین فقط سرنخ‌اند و باید تلفنی/میدانی تأیید شوند.
+
+## سیگنال مثبت و منفی
+
+**مثبت:** مسئله تکرارشونده، زمان/هزینه قابل اندازه‌گیری، دسترسی به فایل، مسئول خرید مشخص، استفاده مجدد و تمایل به پایلوت پولی.
+
+**منفی:** هر پروژه کاملاً یکتا، نبود فایل یا مجوز، نبود معیار پذیرش، بازبینی خروجی پرهزینه‌تر از روش فعلی، یا نبود بودجه‌دار.
+

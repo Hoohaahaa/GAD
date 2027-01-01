@@ -1,40 +1,54 @@
-# Risks and open questions
+# ریسک‌ها و پرسش‌های باز
 
-## Technical risks
-- Generated geometry may be visually convincing but topologically invalid or non-editable.
-- Feature history may not preserve design intent across complex operations.
-- DFM heuristics may be mistaken for simulation or certification.
-- Mould design depends on process, machine, material, workshop standards and engineering judgement.
-- CAD kernel and native-format licensing may constrain product architecture.
-- API/model costs and latency may vary; local deployment may be needed for confidential files.
-- Low-end hardware and connectivity may constrain the interface and cloud workflow.
+## ریسک فنی
 
-## Commercial risks
-- Workshops may be too customised or too small for subscription economics.
-- Existing CAD vendors may add similar copilots.
-- Engineers may distrust AI output or see it as extra review work.
-- Customer files may be confidential and difficult to obtain.
-- The economic buyer may differ from the daily user.
-- Iran-specific sanctions, payment, hosting, export and vendor-access constraints need legal and operational review.
+| ریسک | اثر | پاسخ/کنترل |
+|---|---|---|
+| کیفیت و توپولوژی فایل STEP متفاوت است | شکست یا نتیجه نادرست | کنترل اولیه فایل، ثبت خطا و مجموعه تست |
+| محاسبه ضخامت دیواره پیچیده است | false positive/negative | فقط پس از benchmark؛ نمایش روش و محدودیت |
+| جهت خروج قالب معلوم نیست | تحلیل draft/undercut مبهم | دریافت ورودی صریح و توقف بررسی در نبود آن |
+| یافته هندسی با DFM کامل اشتباه گرفته شود | اعتماد کاذب و ریسک مهندسی | برچسب غربالگری، شواهد و بازبینی متخصص |
+| تفاوت ابزارها و مجوزها | هزینه یا قفل‌شدن فنی | ارزیابی API، مجوز، استقرار و هزینه قبل از انتخاب |
+| داده آزمون کم است | اعتبارسنجی ضعیف | خانواده قطعه محدود و نمونه‌های مرجع دارای مجوز |
 
-## Safety, liability and IP
-- Human engineering approval is mandatory for critical outputs.
-- Keep evidence, assumptions, model/tool versions and approvals.
-- Define responsibility in pilot contracts.
-- Do not use customer designs for model training without explicit opt-in and rights.
-- Avoid claims of guaranteed safety, manufacturability or cost savings without validation.
+## ریسک بازار و اجرا
 
-## Open questions to resolve
-1. Which part family is the best first wedge?
-2. Which CAD package dominates the first target workshops?
-3. Which kernel and automation stack can preserve editable features?
-4. What is the first mould-design task worth automating?
-5. Can a paid pilot be secured before the full product is built?
-6. What hosting and data-control model will customers accept?
-7. Which integrations are essential versus merely desirable?
-8. What is the programme's exact investment instrument and disbursement schedule?
-9. What is the actual cost of a six-month team in the intended location?
-10. What market data can be verified from official and industry sources?
+| ریسک | پاسخ |
+|---|---|
+| بنیان‌گذار تنهاست | جذب/همکاری مکمل در مهندسی نرم‌افزار، هندسه و قالب‌سازی |
+| فایل واقعی در دسترس نیست | توافق محرمانگی، نمونه مصنوعی برای تست فنی و عدم ادعای پایلوت صنعتی |
+| کارگاه‌ها گردش‌کار متفاوت دارند | انتخاب یک خانواده و یک شریک اول؛ ثبت استثناها |
+| خروجی به بازبینی طولانی نیاز دارد | اندازه‌گیری زمان بازبینی و مقایسه با روش فعلی |
+| مشتری حاضر به پرداخت نیست | آزمون پیشنهاد پولی پیش از توسعه دامنه |
+| فروش و دسترسی محدود است | نقشه‌برداری حساب‌ها و کانال‌های صنعتی؛ عدم ادعای بازار بزرگ |
+| تحریم/دسترسی سرویس | ارزیابی حقوقی و فنی؛ عدم وابستگی به یک سرویس یا ارائه‌دهنده |
 
-## Decision rule
-When an open question changes architecture, budget or market positioning, record the evidence and decision in the decision log before implementing it.
+## محرمانگی، ایمنی و مسئولیت
+
+- فایل مشتری بدون مجوز کتبی در مخزن عمومی قرار نمی‌گیرد.
+- استفاده از فایل برای آموزش مدل ممنوع است مگر با اجازه صریح و حقوق روشن.
+- خروجی باید نسخه فایل، روش، فرض، نسخه قاعده و وضعیت بازبینی را ثبت کند.
+- پیشنهاد سیستم معادل تأیید مهندس نیست.
+- قرارداد پایلوت باید مسئولیت‌ها، نگهداری و حذف داده را مشخص کند.
+
+## معیار توقف یا تغییر مسیر
+
+- نبود فایل نمونه مجاز یا متخصص بازبین تا پایان هفته چهارم؛
+- نبود دو بررسی فنی تکرارپذیر تا پایان هفته ششم؛
+- خطای ناموجه یا ابهام در خروجی که با برچسب‌گذاری و بازبینی قابل کنترل نیست؛
+- نبود مسئله تکرارشونده یا نبود تمایل به استفاده/پرداخت تا پایان دوره.
+
+در این شرایط، دامنه باید محدود، مشتری عوض یا فرضیه کنار گذاشته شود؛ اضافه‌کردن قابلیت بیشتر راه‌حل پیش‌فرض نیست.
+
+## پرسش‌های باز
+
+1. کدام خانواده قطعه برای شروع هم پرتکرار است و هم قابل تحلیل؟
+2. کدام نرم‌افزار CAD و نسخه آن در کارگاه هدف رایج است؟
+3. چه ابزار هندسی با مجوز و امکان استقرار مناسب است؟
+4. کدام بررسی DFM با داده موجود قابل اعتبارسنجی است؟
+5. چه کسی نتیجه را بازبینی و مسئولیت آن را می‌پذیرد؟
+6. مشتری برای کدام خروجی حاضر به پرداخت است؟
+7. چه مدل میزبانی و کنترل داده پذیرفتنی است؟
+8. شرایط دقیق سرمایه‌گذاری، پرداخت و تعهدات برنامه چیست؟
+9. هزینه واقعی تیم و ابزار برای ۱۲ هفته چقدر است؟
+10. چه داده بازار از منابع رسمی یا تماس مستقیم قابل تأیید است؟

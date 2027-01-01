@@ -1,29 +1,36 @@
-# GAD — Start here
+# GAD — راهنمای شروع
 
 **GAD**  
-**سامانه هوشمندی و هماهنگی میان طراحی محصول و تولید صنعتی**
+**لایه هوشمندی میان خلق محصول و تولید صنعتی**
 
-> The intelligence and coordination layer between product creation and industrial production.
+> The intelligence layer between product creation and industrial production.
 
-This repository defines the company thesis, product vision, platform architecture, industrial domain model, opportunity, language and presentation direction for GAD.
+## وضعیت فعلی
 
-It is currently a strategy and product-definition workspace. It is not an implementation repository or a claim that the described platform has already been built.
+این مخزن در مرحله تعریف محصول، استراتژی، معماری مفهومی و آماده‌سازی مسیر اعتبارسنجی است. محصول نرم‌افزاری عملیاتی یا MVP ساخته‌شده‌ای وجود ندارد.
 
-## Read in this order
+تمرکز اجرایی پیشنهادی برای ۱۲ هفته نخست، محدود به غربالگری DFM فایل STEP یک قطعه تزریق پلاستیک و تولید گزارش قابل بازبینی است. ساخت CAD پارامتریک و طراحی قالب در دامنه این نسخه نیستند.
 
-1. [Platform thesis](../01-strategy/platform-thesis.md) — what GAD is and what it is not.
-2. [Vision](../01-strategy/vision.md) — the long-term ambition.
-3. [Product definition](../02-product/product-definition.md) — the product concept and user workflows.
-4. [Ecosystem and domain map](../03-architecture/ecosystem-and-domain-map.md) — the industrial world GAD connects.
-5. [System architecture](../03-architecture/system-architecture.md) — conceptual architecture.
-6. [Agent and specialist map](../03-architecture/agent-and-specialist-map.md) — software agents and human expertise.
-7. [Terminology atlas](../11-reference/terminology.md) — shared language across disciplines.
-8. [Visual identity and storytelling](../09-experience/visual-identity-and-storytelling.md) — how GAD should be presented.
+## مسیر مطالعه
 
-## Working distinction
+1. [README اصلی](../../README.md) — خلاصه پروژه و نقطه ورود.
+2. [تز پلتفرم](../01-strategy/platform-thesis.md) — مسئله، جایگاه و فرضیه تمایز.
+3. [تعریف محصول](../02-product/product-definition.md) — کاربر، گردش‌کار و دامنه نسخه اول.
+4. [امکان‌سنجی فنی](../04-engineering/feasibility-and-scope.md) — بررسی‌های ممکن، محدودیت‌ها و معیار پذیرش.
+5. [کشف مشتری](../05-market/customer-discovery-iran.md) — فرضیه مشتری و برنامه مصاحبه.
+6. [پروتکل پایلوت](../05-market/dfm-pilot-protocol.md) — نحوه سنجش خروجی روی فایل واقعی.
+7. [برنامه سرمایه](../07-funding/capital-plan.md) — بودجه و فرض‌های آن.
+8. [نقشه راه](../08-roadmap/roadmap.md) — خروجی‌های هفته‌به‌هفته و دروازه‌های تصمیم.
+9. [ثبت تصمیم‌ها](../10-governance/decision-log.md) — تاریخچه تغییر دامنه و تصمیم‌ها.
 
-- **Vision:** what the platform may become.
-- **Strategy:** why the opportunity exists and where to enter.
-- **Architecture:** how the concepts and domains relate.
-- **Evidence:** what has been verified.
-- **Implementation:** deliberately outside the current workstream.
+## قواعد خواندن اسناد
+
+- **تصمیم:** جهت انتخاب‌شده توسط بنیان‌گذار.
+- **فرضیه:** گزاره‌ای که هنوز شواهد کافی ندارد.
+- **برآورد:** عدد برنامه‌ریزی، نه قیمت یا داده تأییدشده.
+- **شاهد:** داده‌ای با منبع، تاریخ، روش و محدوده روشن.
+- **آینده:** قابلیت خارج از نسخه ۱۲ هفته‌ای.
+
+## مرز کار فعلی
+
+این مخزن در این مرحله برای مستندسازی و آماده‌سازی تصمیم‌هاست. هیچ موتور CAD، زیرساخت GPU، API، اپلیکیشن اجرایی یا قابلیت خودکار DFM در این ریپو پیاده‌سازی نشده است.

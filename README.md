@@ -2,147 +2,132 @@
 
 # GAD
 
-### سامانه هوشمندی و هماهنگی میان طراحی محصول و تولید صنعتی
+### لایه هوشمندی میان خلق محصول و تولید صنعتی
 
-**The intelligence and coordination layer connecting product engineering with industrial production.**
+**The intelligence layer between product creation and industrial production.**
 
 </div>
 
-<p align="center"><img src="assets/story/gad-signal.svg" alt="GAD — connected industrial product context" width="100%" /></p>
+> **وضعیت پروژه:** مرحله ایده و تعریف محصول. محصول نرم‌افزاری عملیاتی یا MVP ساخته‌شده‌ای وجود ندارد.
 
-## In one sentence
+GAD با هدف اتصال اطلاعات، تصمیم‌ها و گردش‌کارهای مهندسی در مسیر تبدیل یک قطعه به محصول قابل تولید شکل گرفته است. به‌جای جایگزینی نرم‌افزارهای CAD، CAE، PLM، ERP یا MES، قرار است زمینه مشترک میان آن‌ها، مهندسان، کارگاه‌ها و تولیدکنندگان را حفظ و هماهنگ کند.
 
-**GAD connects the information, decisions and workflows surrounding a physical product — from its requirements and engineering definition to tooling, suppliers, manufacturing, cost and quality.**
+## مسئله‌ای که از آن شروع می‌کنیم
 
-It is designed to work alongside specialist CAD, CAE, PLM, ERP and manufacturing systems, not replace them.
+در مسیر طراحی و ساخت قطعه صنعتی، اطلاعات بین فایل‌های CAD، نقشه‌ها، پیام‌ها، صفحات گسترده، نرم‌افزارهای تخصصی و تجربه افراد پخش می‌شود. در نتیجه، بخشی از نیازمندی‌ها، فرضیات، تصمیم‌ها و تغییرات هنگام تحویل کار از یک فرد یا مجموعه به مجموعه دیگر گم می‌شود.
 
-## How to understand GAD
+این مسئله در پروژه‌های قطعات تزریق پلاستیک می‌تواند به بازبینی‌های تکراری، تأخیر در بررسی تولیدپذیری، ابهام در مسئولیت‌ها و اصلاح دیرهنگام طراحی منجر شود. اندازه و شدت این مشکلات در بازار هدف ایران هنوز باید با مصاحبه و داده واقعی سنجیده شود.
 
-<pre>
-PRODUCT INTENT
-      ↓
-REQUIREMENTS & DESIGN
-      ↓
-ENGINEERING DEFINITION
-      ↓
-MATERIALS · PROCESS · DFM
-      ↓
-TOOLING & SUPPLIERS
-      ↓
-MANUFACTURING & QUALITY
-      ↓
-COST · DELIVERY · FEEDBACK
-</pre>
+## نقطه ورود: غربالگری DFM فایل STEP
 
-GAD maintains the shared context between these stages: what is being made, why decisions were taken, which revisions are current, who is responsible, what evidence supports a decision, and what downstream work may be affected by a change.
+در نخستین بازه ۱۲ هفته‌ای، GAD روی یک خروجی محدود و قابل ارزیابی تمرکز می‌کند:
 
-## The gap GAD addresses
+**دریافت فایل STEP یک قطعه تزریق پلاستیک و تولید گزارش غربالگری DFM با شواهد قابل بازبینی توسط متخصص.**
 
-Industrial work is distributed across specialist software, files, teams and organisations. The handoffs between them can lose requirements, revision context, decisions and dependencies.
+گزارش فقط بررسی‌هایی را نمایش می‌دهد که ابزار و داده موجود واقعاً قادر به انجام آن‌هاست. موارد نامطمئن، نیازمند شبیه‌سازی یا خارج از دامنه، صریحاً «بررسی‌نشده» یا «نیازمند بازبینی متخصص» علامت می‌خورند.
 
-GAD's proposed value is to make that context connected and usable across the product's industrial lifecycle.
+### در ۱۲ هفته چه چیزی قرار است تحویل شود؟
 
-| Existing tools | GAD's complementary role |
+- گردش‌کار دریافت فایل STEP، ثبت واحد و کنترل اولیه هندسه؛
+- مجموعه محدودی از بررسی‌های DFM که امکان پیاده‌سازی و اعتبارسنجی آن‌ها در زمان دوره اثبات شود؛
+- نمایش یافته‌ها با محل هندسی، مقدار اندازه‌گیری‌شده یا مبنای تشخیص، شدت و توضیح؛
+- گزارش قابل خروجی گرفتن شامل فرضیات، محدودیت‌ها و موارد نیازمند بررسی؛
+- بازبینی خروجی با متخصص قالب‌سازی و آزمون روی فایل‌های واقعیِ دارای مجوز؛
+- یک تا دو پایلوت محدود، در صورت دسترسی و توافق با کارگاه.
+
+این برنامه تعهد به ساخت موتور کامل DFM، طراحی خودکار قالب یا محصول تجاری کامل نیست.
+
+## تفکیک نسخه اولیه از چشم‌انداز
+
+```mermaid
+flowchart TD
+    A["۱۲ هفته نخست<br/>STEP → DFM screening report"] --> B["مرحله بعد<br/>CAD پارامتریک و نقشه مهندسی"]
+    B --> C["توسعه مهندسی<br/>کمک به طراحی قالب"]
+    C --> D["چشم‌انداز پلتفرم<br/>قصد → محصول → قالب → تولید"]
+    D --> E["اتصال به تأمین‌کننده‌ها<br/>هزینه، کیفیت و سیستم‌های صنعتی"]
+```
+
+| سطح | دامنه |
 |---|---|
-| CAD / CAE | Connect design artefacts to requirements, decisions and downstream dependencies |
-| PLM / PDM | Extend product context across external organisations and operational workflows |
-| ERP / MES | Connect engineering changes to cost, capacity and production context |
-| Supplier and workshop systems | Make capabilities, responsibilities, quotes and handoffs part of the product context |
+| **نسخه اولیه ۱۲ هفته‌ای** | غربالگری DFM فایل STEP، گزارش شواهددار، بازبینی متخصص |
+| **پس از دوره** | توسعه CAD پارامتریک، نقشه مهندسی و گردش‌کارهای اصلاح طراحی |
+| **چشم‌انداز بلندمدت** | کمک به طراحی قالب، مستندات ساخت، هزینه، تأمین و اتصال به سیستم‌های صنعتی |
 
-## First commercial entry point
+## کاربر و مشتری اولیه
 
-**Plastic injection moulding — starting with mould-making workshops.**
+فرضیه مشتری اولیه، کارگاه‌های قالب‌سازی تزریق پلاستیک است؛ به‌ویژه مجموعه‌هایی که فایل سه‌بعدی قطعه را برای بررسی اولیه، برآورد یا شروع طراحی قالب دریافت می‌کنند.
 
-The first product scope should focus on a bounded workflow where GAD can connect:
-1. Part requirements and engineering inputs.
-2. Part geometry, materials and manufacturing constraints.
-3. DFM findings and unresolved engineering questions.
-4. Mould project context, components and revision dependencies.
-5. Drawings, supplier/workshop handoffs and cost-related information.
+کاربر روزانه می‌تواند مهندس طراحی قالب یا مسئول فنی باشد؛ خریدار ممکن است مالک یا مدیر کارگاه باشد. این تفکیک باید در مصاحبه‌ها تأیید شود.
 
-The platform vision is broader, but the first release must prove value in this specific environment. Die casting and other manufacturing processes are expansion opportunities, not assumed first-release capabilities.
+## بازار و مدل درآمدی
 
-## A practical example
+بازار اولیه ایران است. در حال حاضر تعداد معتبر و راستی‌آزمایی‌شده کارگاه‌های واجد شرایط، بودجه خرید و تمایل به پرداخت در دسترس نیست؛ بنابراین اندازه بازار قطعی اعلام نمی‌شود.
 
-A part dimension changes. GAD should help identify the linked requirements, geometry revision, DFM checks, mould components, drawings, supplier conversations and cost estimates that may need review.
+مدل‌های درآمدی قابل آزمون:
+- پایلوت مهندسی پولی برای یک گردش‌کار مشخص؛
+- اشتراک کارگاهی پس از اثبات استفاده تکرارشونده؛
+- استقرار سازمانی و اتصال به سیستم‌های داخلی در مراحل بعد.
 
-It should show the source and confidence of each finding. It should not silently approve engineering changes or claim that a design is production-safe without validated checks and qualified human approval.
+هر قیمت یا اندازه بازار باید پس از مصاحبه، بررسی فاکتورهای واقعی و آزمون تمایل به پرداخت ثبت شود.
 
-## Product model
+## سرمایه و محل مصرف
 
-| Domain | What it is responsible for |
-|---|---|
-| **Product Context** | Product identity, requirements, decisions, evidence and revision history |
-| **Engineering Context** | Parts, geometry references, materials, processes, constraints and DFM |
-| **Industrial Network** | Organisations, suppliers, workshops, capabilities and project relationships |
-| **Operations Context** | Cost, capacity, schedules, production and quality information |
-| **Intelligence & Workflow** | Cross-domain reasoning, impact analysis, task coordination and review |
-| **Integration** | Connections to CAD/CAE, PLM/PDM, ERP/MES, file formats and APIs |
+**درخواست برنامه‌ریزی‌شده: ۳ میلیارد تومان برای یک برنامه ۱۲ هفته‌ای.** ارقام زیر برآورد برنامه‌ریزی هستند، نه استعلام قیمت یا تعهد هزینه قطعی.
 
-These are logical product domains, not a claim that separate software modules already exist.
+| بخش | مبلغ (میلیون تومان) |
+|---|---:|
+| تیم مهندسی و محصول | ۱٬۵۰۰ |
+| متخصص قالب‌سازی | ۴۰۰ |
+| زیرساخت و ابزار | ۲۰۰ |
+| نمونه‌سازی و تست صنعتی | ۳۵۰ |
+| تحقیق میدانی و پایلوت | ۲۰۰ |
+| عملیات و ذخیره ریسک | ۳۵۰ |
+| **جمع** | **۳٬۰۰۰** |
 
-## Architecture at a glance
+جزئیات فرض‌ها و ارزش مورد انتظار هر بخش در [برنامه سرمایه](docs/07-funding/capital-plan.md) آمده است.
 
-The proposed architecture is centred on a persistent project/product context:
+## بنیان‌گذار
 
-- **Experience:** project workspace, product view, task and review surfaces.
-- **Intent and ingestion:** text, voice, images, sketches and imported engineering files.
-- **Canonical product context:** structured entities, relationships, versions, decisions and evidence.
-- **Engineering capabilities:** adapters and services for geometry, DFM, tooling, drawings and validated external solvers.
-- **Intelligence and orchestration:** scoped AI agents that interpret, plan, call tools and explain results.
-- **Integrations:** CAD/CAE, PLM/PDM, ERP/MES, suppliers and manufacturing systems.
-- **Trust foundations:** permissions, auditability, provenance, approvals and data governance.
+بنیان‌گذار دارای تحصیلات طراحی صنعتی، تجربه نزدیک با محیط‌های تولیدی از جمله تزریق پلاستیک، چینی و سرامیک، چاپ و بسته‌بندی و ریخته‌گری، و حدود پنج سال تجربه طراحی محصول دیجیتال و UX است. این پیشینه برای کشف مسئله و طراحی گردش‌کار محصول مرتبط است؛ جایگزین تخصص مهندسی مکانیک، CAD یا قالب‌سازی نیست.
 
-See [System architecture](docs/03-architecture/system-architecture.md) and [Engineering graph](docs/03-architecture/engineering-graph.md).
+GAD در حال حاضر پروژه‌ای تک‌بنیان‌گذار در مرحله تعریف و اعتبارسنجی است و برای توسعه به تخصص مکمل در مهندسی نرم‌افزار/هوش مصنوعی، هندسه و CAD و قالب‌سازی نیاز دارد.
 
-## What GAD is — and is not
+## ریسک‌های اصلی
 
-**GAD is:**
-- a product-context and coordination platform for industrial work;
-- a connective intelligence layer across tools, teams and organisations;
-- a system designed to make dependencies, decisions and change impact visible.
+- امکان‌پذیری فنی بعضی بررسی‌های DFM روی هندسه‌های متنوع؛
+- دسترسی قانونی و عملی به فایل‌های واقعی مشتری؛
+- اعتماد متخصص به یافته‌ها و هزینه بازبینی؛
+- تفاوت استانداردها و گردش‌کار کارگاه‌ها؛
+- نبود تمایل به پرداخت یا تکرار استفاده؛
+- محرمانگی فایل‌های طراحی و محدودیت‌های ابزار و زیرساخت.
 
-**GAD is not:**
-- a replacement for Autodesk, Siemens or specialist CAD/CAE systems;
-- an autonomous engineer whose output is automatically safe for production;
-- a generic chatbot placed on top of manufacturing files;
-- a public supplier marketplace as its initial product.
+پاسخ به این ریسک‌ها در [دفتر ریسک‌ها](docs/10-governance/risks-and-open-questions.md) تعریف شده است.
 
-## Repository map
+## برنامه ۱۲ هفته‌ای و معیار تصمیم
 
-| Area | Contents |
-|---|---|
-| [00 — Start here](docs/00-start-here/README.md) | Reading guide and project status |
-| [01 — Strategy](docs/01-strategy/platform-thesis.md) | Thesis, vision and opportunity assessment |
-| [02 — Product](docs/02-product/product-definition.md) | Users, workflows and product boundaries |
-| [03 — Architecture](docs/03-architecture/system-architecture.md) | Domain model, graph, agents and system structure |
-| [04 — Engineering](docs/04-engineering/feasibility-and-scope.md) | Feasibility, constraints and technical scope |
-| [05 — Market](docs/05-market/customer-discovery-iran.md) | Initial market and customer discovery |
-| [06 — Business](docs/06-business/business-model.md) | Business model hypotheses |
-| [07 — Funding](docs/07-funding/capital-plan.md) | Funding logic and use of funds |
-| [08 — Roadmap](docs/08-roadmap/roadmap.md) | Staged validation and development |
-| [09 — Experience](docs/09-experience/visual-identity-and-storytelling.md) | Repository presentation and interface principles |
-| [10 — Governance](docs/10-governance/decision-log.md) | Decisions, risks and open questions |
-| [11 — Reference](docs/11-reference/terminology.md) | Categorised terminology atlas |
+برنامه در سه بخش اجرا می‌شود: کشف مسئله و قفل‌کردن دامنه، اثبات فنی محدود، و پایلوت/ارزیابی. معیار موفقیت صرفاً «ساخت دمو» نیست؛ باید خروجی روی فایل مجاز و واقعی توسط متخصص بازبینی شود و شواهدی از ارزش برای کارگاه به دست آید.
 
-## Status and evidence discipline
+در پایان دوره، ادامه مسیر به یکی از این شواهد وابسته است: استفاده تکرارشونده، تمایل مکتوب به پایلوت پولی، یا داده روشن برای تغییر مسئله/مشتری.
 
-This repository is a **strategy, product-definition, architecture and investment-preparation workspace**. It is not a completed product or a working engineering automation platform.
+جزئیات: [نقشه راه ۱۲ هفته‌ای](docs/08-roadmap/roadmap.md) · [پروتکل پایلوت DFM](docs/05-market/dfm-pilot-protocol.md)
 
-Claims are separated into:
-- **Confirmed direction** — explicitly agreed product decisions.
-- **Hypothesis** — a proposition that still needs validation.
-- **Evidence required** — a claim needing interviews, measurements, technical tests or reliable sources.
-- **Future scope** — a longer-term capability, not a first-release promise.
+## نقشه اسناد
 
-Market sizes, customer counts, performance, accuracy, revenue and savings must not be presented as facts without a traceable source, date, geography, definition and calculation.
+- [شروع و راهنمای مطالعه](docs/00-start-here/README.md)
+- [تز پلتفرم](docs/01-strategy/platform-thesis.md) · [چشم‌انداز](docs/01-strategy/vision.md)
+- [تعریف محصول](docs/02-product/product-definition.md)
+- [امکان‌سنجی و مرز فنی](docs/04-engineering/feasibility-and-scope.md)
+- [کشف مشتری در ایران](docs/05-market/customer-discovery-iran.md) · [پروتکل پایلوت](docs/05-market/dfm-pilot-protocol.md)
+- [مدل کسب‌وکار](docs/06-business/business-model.md)
+- [برنامه سرمایه](docs/07-funding/capital-plan.md)
+- [نقشه راه](docs/08-roadmap/roadmap.md)
+- [ثبت تصمیم‌ها](docs/10-governance/decision-log.md) · [ریسک‌ها](docs/10-governance/risks-and-open-questions.md)
+- [واژه‌نامه تخصصی](docs/11-reference/terminology.md)
 
 ---
 
 <div align="center">
 
-**GAD / PRODUCT CONTEXT FOR INDUSTRIAL PRODUCTION**
-
-از تعریف محصول تا هماهنگی مهندسی، تأمین و تولید.
+**GAD / FROM PRODUCT INTENT TO INDUSTRIAL REALITY**
 
 </div>
